@@ -12,6 +12,8 @@ Every value is attained by a process that is mixing under the time shift. Input 
 
 The two proofs can be checked separately. The interval calculation uses probability and finite combinatorics. The [forcing argument](SPECTRUM.md#what-cohen-forcing-adds) uses only the two explicit functions of the parameter derived here.
 
+The [quantum extension](QUANTUM.md) keeps the same classical input and label constraints and encodes the hidden bit in a pair of pure states. Orthogonal states recover this interval. For two singlet pairings with overlap $1/2$ the maximum decreases to about 0.338929433 bits per site.
+
 ## The fixed observations
 
 Use two symbols over label 0, two over label 1, and one each over labels 2 and 3. These are the [actual moment fibers](ENTROPY.md#the-six-symbols). At labels 0 and 1 the parity bit selects the symbol. These times are called exposed. The map $M_5$ reveals the label and $M_7$ recovers the full symbol.
