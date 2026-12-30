@@ -6,10 +6,11 @@ How many odd power sums determine a multiset of positive numbers? For multisets 
 
 The finite example below has a sharp answer. Among 326,298 pairs, odd powers through degree seven distinguish all 266,583 signed multiplicity vectors. Degree five falls short.
 
-Three extensions use the same 19 weights.
+Four extensions use the same 19 weights.
 
 - [Larger multisets](SCALING.md) have lengths $4t,9t$ and sum $112t$ on each side. Degree seven works exactly at $t=1,2$. The [counterexample at $t=3$](SCALING.md#a-collision-at-scale-three) survives the cubic congruence and an extra parity bit. [Degree 35 is sharp](SCALING.md#why-35-is-sharp) across all scales.
 - [Entropy of odd-moment observations](ENTROPY.md) applies work of Nguyen–Pak and Kassabov–Pak. The degree-seven loss for uniform independent signed symbols grows as $14\log_2 t+O(1)$ bits per site. At the original scale, [two processes](ENTROPY.md#two-explicit-rates-with-matching-blocks) have identical distributions on 12 consecutive sites yet have rates of 2 and 2.4 bits per site. Degree five sends both to the same independent process. Degree seven preserves each rate.
+- [The full entropy-loss interval](SPECTRUM.md) fixes that 12-site law and the complete degree-five output law. Mixing processes realize every loss in $[0,211469/524288]$ bits per site. A single 13-site word identifies the parameter in this family. A separate [Cohen forcing argument](SPECTRUM.md#what-cohen-forcing-adds) gives a perfect set of parameters whose word probabilities and losses are jointly algebraically independent over the ground-model reals in the extension.
 - [Self-avoiding walks and percolation](WALKS.md) builds on Grimmett–Li and Grimmett–Kesten–Zhang. On six symbols the same degree-five image admits a Cantor set of topological entropy losses. A family of probability measures on these shifts has zero loss up to the bond percolation threshold on $\mathbb Z^3$ and positive loss above it.
 
 ## Recovery from odd power sums
@@ -130,5 +131,7 @@ python3 verify_extensions.py
 ```
 
 It checks the scale-three collision, both scale-two searches, a degree-33 collision separated at degree 35, the scale-one fibers and the finite random-walk calculations. It uses only the Python standard library. The counting asymptotics, the limiting entropy rates and the [Cantor set of losses](ENTROPY.md#a-cantor-set-of-entropy-losses) are proved in the notes.
+
+Run `python3 verify_spectrum.py` for the [interval checks](verify_spectrum.py). The verifier computes the upper endpoint by exhaustive enumeration and a return recurrence, then checks the 13-site word. The [proof and audit guide](SPECTRUM.md#how-to-check-the-argument) separate the finite checks from the limiting and set-theoretic arguments.
 
 Run `python3 verify_walks.py` for the [walk checks](verify_walks.py), including the planar walk counts, the seven possible displacement codes and the exact number of distinct sites expected across four departures.

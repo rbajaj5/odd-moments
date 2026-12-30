@@ -138,6 +138,8 @@ marked by these two elements and their inverses in the same order as above. Its 
 
 At $R=5$ this gives agreement through **12 consecutive sites**. The [verifier](verify_extensions.py) checks a moved point for each of the 118,096 nonempty reduced words of length at most 10 on the 485-point ball. It also checks the seven-site free-tree value $\mathbb E R_7/7=913/2048$ by direct enumeration and an independent return recurrence. The limiting rates follow from the proof.
 
+**How far apart can the rates be?** Fix the same 12-site input law and the entire independent uniform output law. The [full interval proof](SPECTRUM.md) gives all losses from zero to $211469/524288$ bits per site. The free-group loss $2/5$ lies strictly inside this interval. The construction varies the color rule on long returns, keeping the recurrent group fixed.
+
 ## Why the input support is non-sofic
 
 A sofic symbolic shift over $\mathbb Z$ has a regular language of allowed finite blocks. Here the support language is nonregular whenever the auxiliary group $H$ is infinite.
