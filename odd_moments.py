@@ -1,6 +1,8 @@
 """Verify odd-moment recovery for a finite family of pairs of multisets."""
 
+from fractions import Fraction
 from itertools import product
+from math import isqrt
 
 TOTAL = 112
 WEIGHTS = tuple(d * place for place in (1, 10, 100) for d in range(1, 10)
@@ -45,6 +47,13 @@ def check_examples():
         assert all(v in WEIGHTS for v in y)
 
 
+def eisenstein_index(level):
+    """Evaluate the prime-level index formula for the cuspidal Hecke algebra."""
+    if level < 5 or any(level % d == 0 for d in range(2, isqrt(level) + 1)):
+        raise ValueError("The level must be prime and at least 5.")
+    return Fraction(level - 1, 12).numerator
+
+
 def verify():
     if not __debug__:
         raise RuntimeError("Run Python with assertions enabled.")
@@ -53,6 +62,10 @@ def verify():
     right = [(moments(y), encode(y)) for y in family(9, TOTAL)]
     assert (len(left), len(right)) == (51, 6398)
 
+    level = 3853
+    index = eisenstein_index(level)
+    assert index == 321 == 3 * 107
+    zero_in_quotient = 0
     signed_counts = set()
     prefixes = [set() for _ in DEGREES]
     for (sx, cx), (sy, cy) in product(left, right):
@@ -61,12 +74,18 @@ def verify():
         # Thus cx - cy encodes the signed vector injectively.
         signed_counts.add(cx - cy)
         delta = tuple(a - b for a, b in zip(sx, sy))
+        cubic = delta[1]
+        assert cubic != 0 and cubic % 3 == 0
+        vanishes = cubic % index == 0
+        assert vanishes == (cubic % 107 == 0)
+        zero_in_quotient += vanishes
         for k, seen in enumerate(prefixes, 1):
             seen.add(delta[:k])
 
     sizes = [len(seen) for seen in prefixes]
     assert len(signed_counts) == 266583
     assert sizes == [1, 49074, 266083, 266583]
+    assert zero_in_quotient == 3090
     # The moment vector is a function of the signed counts.
     # Equal image and domain sizes therefore imply injectivity.
     degree = DEGREES[sizes.index(len(signed_counts))]
@@ -75,6 +94,8 @@ def verify():
     print("Signed multiplicity vectors:", len(signed_counts))
     print("Distinct vectors through degrees 1, 3, 5, 7:", sizes)
     print("Smallest sufficient odd degree in this family:", degree)
+    print(f"Eisenstein index at level {level}:", index)
+    print("Pairs with cubic difference zero in the quotient:", zero_in_quotient)
 
 
 if __name__ == "__main__":
