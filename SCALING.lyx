@@ -1,0 +1,1587 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties false
+\origin unavailable
+\textclass article
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\pdf_quoted_options "urlcolor=blue"
+\papersize a4
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 18mm
+\topmargin 18mm
+\rightmargin 18mm
+\bottommargin 22mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip medskip
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Odd moments at larger scales
+\end_layout
+
+\begin_layout Standard
+Keep the 19 weights in the 
+\begin_inset CommandInset href
+LatexCommand href
+name "original example"
+target "https://github.com/rbajaj5/odd-moments/blob/main/README.md"
+literal "false"
+
+\end_inset
+
+ fixed.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+W=\{1,\ldots,9\}\cup\{10,20,\ldots,100\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+At scale 
+\begin_inset Formula $t\ge1$
+\end_inset
+
+,
+ the multisets 
+\begin_inset Formula $X,Y$
+\end_inset
+
+ have lengths 
+\begin_inset Formula $4t,9t$
+\end_inset
+
+ and each sums to 
+\begin_inset Formula $112t$
+\end_inset
+
+.
+ A 
+\series bold
+symbol
+\series default
+ is the difference 
+\begin_inset Formula $c=x-y$
+\end_inset
+
+ of their multiplicity vectors.
+ Different pairs can give the same symbol.
+ Write 
+\begin_inset Formula $A_{t}$
+\end_inset
+
+ for the set of symbols and put
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+D_{j}(c)=\sum_{v\in W}c(v)v^{j},\qquad M_{d}(c)=(D_{1},D_{3},\ldots,D_{d})
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+for odd 
+\begin_inset Formula $d$
+\end_inset
+
+.
+ Throughout,
+ 
+\begin_inset Formula $D_{0}=-5t$
+\end_inset
+
+ and 
+\begin_inset Formula $D_{1}=0$
+\end_inset
+
+.
+ We may also restrict to 
+\begin_inset Formula $321\mid D_{3}$
+\end_inset
+
+,
+ as in the 
+\begin_inset CommandInset href
+LatexCommand href
+name "level-3853 calculation"
+target "https://github.com/rbajaj5/odd-moments/blob/main/README.md#the-eisenstein-ideal-at-level-3853"
+literal "false"
+
+\end_inset
+
+.
+ The results below hold with or without that restriction.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Theorem.
+
+\series default
+ The map 
+\begin_inset Formula $M_{7}$
+\end_inset
+
+ is injective on 
+\begin_inset Formula $A_{t}$
+\end_inset
+
+ exactly for 
+\begin_inset Formula $t=1,2$
+\end_inset
+
+.
+ The least odd degree sufficient at every scale is 
+\series bold
+35
+\series default
+.
+ Both failures of injectivity proved below persist if we also record the bit 
+\begin_inset Formula $b(c)=(c(2)+c(4))\bmod2$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The first assertion uses two small exhaustive searches at scale two.
+ The proof of the uniform cutoff is independent of those searches.
+\end_layout
+
+\begin_layout Section
+A collision at scale three
+\end_layout
+
+\begin_layout Standard
+Consider the following signed vector on weights 1 through 10,
+ extended by zero elsewhere.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+z=(4,-10,6,0,6,-9,-1,8,-5,1).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Write 
+\begin_inset Formula $U,V$
+\end_inset
+
+ for the multisets given by the positive and negative parts of 
+\begin_inset Formula $z$
+\end_inset
+
+.
+ Each has length 25 and sum 126.
+ Direct substitution gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+(D_{0},D_{1},D_{3},D_{5},D_{7},D_{9})(z)=(0,0,0,0,0,17\,418\,240).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The length 25 is too large for the left side at scale three.
+ To realize 
+\begin_inset Formula $z$
+\end_inset
+
+ as a 
+\series bold
+difference of two symbols
+\series default
+,
+ take
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\begin{aligned}P & =(1,1,5,5,5,5,70,70,70,100), & Q & =(100,100,10,4),\\
+A & =(1,3), & B & =(2,2).
+\end{aligned}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Use addition and subtraction of multiplicities.
+ The deletions are possible since 
+\begin_inset Formula $A\subseteq U$
+\end_inset
+
+ and 
+\begin_inset Formula $B\subseteq V$
+\end_inset
+
+.
+ Compare
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+(X_{1},Y_{1})=(P+A,\ Q+V-B),\qquad(X_{2},Y_{2})=(P+B,\ Q+U-A).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Each pair has lengths 12 and 27,
+ with sum 336 on each side.
+ Subtracting their symbols cancels 
+\begin_inset Formula $P,Q,A,B$
+\end_inset
+
+ and leaves 
+\begin_inset Formula $c_{1}-c_{2}=z$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="6" columns="2">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Quantity
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Common value
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $D_{1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $D_{3}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $22{,}470=70\cdot321$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $D_{5}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $-4{,}958{,}370{,}570$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $D_{7}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $-75{,}293{,}746{,}960{,}530$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $b$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus 
+\begin_inset Formula $D_{9}$
+\end_inset
+
+ separates these two symbols.
+ This calculation alone says nothing about injectivity of 
+\begin_inset Formula $M_{9}$
+\end_inset
+
+ on the entire scale-three family.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Padding.
+
+\series default
+ The scale-one pair
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+((6,8,8,90),\ (1,1,1,1,1,5,5,7,90))
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+has 
+\begin_inset Formula $D_{3}=642=2\cdot321$
+\end_inset
+
+.
+ Add 
+\begin_inset Formula $t-3$
+\end_inset
+
+ copies to both candidate pairs,
+ left to left and right to right.
+ Their difference stays 
+\begin_inset Formula $z$
+\end_inset
+
+,
+ so the collision persists at every 
+\begin_inset Formula $t\ge3$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Why the first failure is at three
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $t=1$
+\end_inset
+
+ the 
+\begin_inset CommandInset href
+LatexCommand href
+name "original enumeration"
+target "https://github.com/rbajaj5/odd-moments/blob/main/odd_moments.py"
+literal "false"
+
+\end_inset
+
+ establishes the claim.
+ For 
+\begin_inset Formula $t=2$
+\end_inset
+
+,
+ suppose two pairs agree under 
+\begin_inset Formula $M_{7}$
+\end_inset
+
+.
+ Cross-add to obtain 
+\begin_inset Formula $X+Y'$
+\end_inset
+
+ and 
+\begin_inset Formula $X'+Y$
+\end_inset
+
+,
+ each of length 26 and sum 448.
+ Let 
+\begin_inset Formula $d$
+\end_inset
+
+ be the difference of their multiplicities.
+ We must prove 
+\begin_inset Formula $d=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+Cancel the weights above 10
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $j=1,3,5,7$
+\end_inset
+
+ put
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+H_{j}=\sum_{i=1}^{10}d(10i)i^{j}=-\sum_{v=1}^{9}d(v)(v/10)^{j}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The second expression is a difference of two sums with at most 26 terms each in 
+\begin_inset Formula $[0,1]$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $|H_{j}|\le26$
+\end_inset
+
+.
+ Now use
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\begin{aligned}f_{5}(u) & =u(u^{2}-1)(u^{2}-4)=u^{5}-5u^{3}+4u,\\
+f_{7}(u) & =f_{5}(u)(u^{2}-9)=u^{7}-14u^{5}+49u^{3}-36u.
+\end{aligned}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+At integral arguments these are products of five and seven consecutive integers,
+ hence multiples of 
+\begin_inset Formula $120$
+\end_inset
+
+ and 
+\begin_inset Formula $5040$
+\end_inset
+
+.
+ On 
+\begin_inset Formula $[0,1]$
+\end_inset
+
+ each has constant sign and absolute value at most 4 and 36 respectively.
+ The low-weight expression for 
+\begin_inset Formula $H_{j}$
+\end_inset
+
+ therefore gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\begin{aligned}|H_{5}-5H_{3}+4H_{1}| & \le104<120,\\
+|H_{7}-14H_{5}+49H_{3}-36H_{1}| & \le936<5040.
+\end{aligned}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Both combinations vanish.
+ Thus 
+\begin_inset Formula $H_{7}-H_{1}=21(H_{3}-H_{1})$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $6\mid i^{3}-i$
+\end_inset
+
+ for each integer 
+\begin_inset Formula $i$
+\end_inset
+
+,
+ the left side is divisible by 126.
+ Its absolute value is at most 52,
+ so 
+\series bold
+all four 
+\begin_inset Formula $H_{j}$
+\end_inset
+
+ are equal
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+Divide the weights above 10 by ten.
+ On each side the resulting multiset 
+\begin_inset Formula $T$
+\end_inset
+
+ has entries in 
+\begin_inset Formula $\{2,\ldots,10\}$
+\end_inset
+
+ and sum at most 
+\begin_inset Formula $\lfloor448/10\rfloor=44$
+\end_inset
+
+.
+ The two multisets have matching triples
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\left(\sum_{i\in T}(i^{j}-i)\right)_{j=3,5,7}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+because 
+\begin_inset Formula $H_{j}-H_{1}=0$
+\end_inset
+
+ and the omitted part 
+\begin_inset Formula $i=1$
+\end_inset
+
+ contributes zero.
+ The first search in 
+\begin_inset CommandInset href
+LatexCommand href
+name "the verifier"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_extensions.py"
+literal "false"
+
+\end_inset
+
+ enumerates these multisets in sorted order,
+ including the empty one.
+ 
+\series bold
+All 29,292 triples are distinct.
+
+\series default
+ The weights above 10 must therefore cancel.
+\end_layout
+
+\begin_layout Subsection
+Finish on weights 1 through 10
+\end_layout
+
+\begin_layout Standard
+Cancel identical entries on the two sides.
+ If 26 entries remained on each,
+ their sums could be at most 260,
+ contradicting 448.
+ Each sign of 
+\begin_inset Formula $d$
+\end_inset
+
+ thus has mass at most 25.
+ The second search gives precisely
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\{d\in\mathbb{Z}^{10}:D_{0}=D_{1}=D_{3}=D_{5}=D_{7}=0,\quad\|d^{+}\|_{1},\|d^{-}\|_{1}\le25\}=\{0,z,-z\}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For either nonzero choice,
+ each remaining side has 25 entries of sum 126.
+ The one canceled entry would need weight 
+\begin_inset Formula $448-126=322$
+\end_inset
+
+,
+ which is unavailable.
+ Hence 
+\begin_inset Formula $d=0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+How the search is certified.
+
+\series default
+ The search uses the following rows,
+ with the first formula for 
+\begin_inset Formula $1\le k\le4$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+B_{k}(v)=\binom{v+k-1}{2k-1},\qquad B_{5}=1-B_{1}+B_{2}-2B_{3}+5B_{4}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The first four polynomials are odd with successive degrees 
+\begin_inset Formula $1,3,5,7$
+\end_inset
+
+.
+ The last adds the constant row.
+ On weights 1 through 10,
+ all five rows are nonnegative and row 
+\begin_inset Formula $k$
+\end_inset
+
+ has its first nonzero entry at 
+\begin_inset Formula $v=k$
+\end_inset
+
+.
+ The verifier checks these properties.
+ Assign 
+\begin_inset Formula $d(i)$
+\end_inset
+
+ for 
+\begin_inset Formula $i=10,9,\ldots,1$
+\end_inset
+
+,
+ trying every integer allowed by the two remaining budgets.
+ For row 
+\begin_inset Formula $\min(i,5)$
+\end_inset
+
+ let 
+\begin_inset Formula $m$
+\end_inset
+
+ be its maximum on the unassigned prefix,
+ or zero if empty.
+ With budgets 
+\begin_inset Formula $p,q$
+\end_inset
+
+ left after the choice,
+ that prefix can contribute only in 
+\begin_inset Formula $[-qm,pm]$
+\end_inset
+
+.
+ Prune if this interval cannot cancel the assigned sum.
+ At 
+\begin_inset Formula $i\le5$
+\end_inset
+
+ the prefix on the chosen row vanishes,
+ forcing exact equality.
+ All five rows are checked at each leaf.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Variant at scale two.
+
+\series default
+ Allowing every number with a single nonzero decimal digit up to 224 would also admit 200.
+ Adding the part 20 to the first search yields 30,501 distinct triples from 30,501 multisets.
+ The required weight 322 is still missing.
+ The results below concern the fixed set 
+\begin_inset Formula $W$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+Why 35 is sharp
+\end_layout
+
+\begin_layout Standard
+Form the 
+\begin_inset Formula $19\times19$
+\end_inset
+
+ matrix 
+\begin_inset Formula $F=(v^{j})$
+\end_inset
+
+ on columns 
+\begin_inset Formula $v\in W$
+\end_inset
+
+ and rows 
+\begin_inset Formula $j=0,1,3,\ldots,35$
+\end_inset
+
+.
+ A nonzero linear combination of its rows corresponds to a polynomial with at most 19 terms.
+ By Descartes' rule of signs it has at most 18 distinct positive roots.
+ It cannot vanish on all of 
+\begin_inset Formula $W$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $F$
+\end_inset
+
+ is invertible.
+ At a given scale 
+\begin_inset Formula $D_{0}$
+\end_inset
+
+ is known.
+ Appending it to 
+\begin_inset Formula $M_{35}$
+\end_inset
+
+ recovers 
+\begin_inset Formula $c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+For necessity,
+ remove the final row of 
+\begin_inset Formula $F$
+\end_inset
+
+.
+ The remaining matrix has rank 18.
+ Use rational elimination,
+ clear denominators and divide by the common factor to obtain a primitive nonzero integer vector 
+\begin_inset Formula $w$
+\end_inset
+
+ in its kernel.
+ Then
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+D_{0}(w)=D_{1}(w)=D_{3}(w)=\cdots=D_{33}(w)=0,\qquad D_{35}(w)\ne0.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We must still realize the perturbation by actual pairs.
+ Here is a strictly positive pair of multiplicity vectors 
+\begin_inset Formula $x_{*},y_{*}$
+\end_inset
+
+ at scale six.
+ Put 
+\series bold
+one of each weight
+\series default
+ on each side,
+ then append the following entries.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="4">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Side
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Extra entries
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Extra sum
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Final length
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Left
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $1,7,9,30,30$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+77
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+24
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Right
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+28 copies of 1 and 7 copies of 7
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+77
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+54
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The weights sum to 595,
+ so both totals are 
+\begin_inset Formula $672=112\cdot6$
+\end_inset
+
+.
+ Their cubic difference is 
+\begin_inset Formula $52{,}644=164\cdot321$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $N=2\max_{v}|w(v)|$
+\end_inset
+
+.
+ At scale 
+\begin_inset Formula $6N$
+\end_inset
+
+ compare the two pairs of 
+\series bold
+multiplicity vectors
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+(Nx_{*},Ny_{*}),\qquad(Nx_{*}+2w,Ny_{*}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+All coordinates are nonnegative.
+ The constant and linear rows preserve the lengths and sums.
+ The cubic restriction holds and the even perturbation preserves the bit 
+\begin_inset Formula $b$
+\end_inset
+
+.
+ These symbols agree through degree 33 and differ at 35.
+ Padding as above works at every larger scale.
+\end_layout
+
+\begin_layout Standard
+This proves sharpness across scales without claiming that 
+\begin_inset Formula $6N$
+\end_inset
+
+ is the first failure of degree 33.
+ The verifier constructs both pairs with exact integers,
+ keeping multiplicities compressed.
+\end_layout
+
+\begin_layout Section
+Counting distinct images
+\end_layout
+
+\begin_layout Standard
+Write 
+\begin_inset Formula $B_{d,t}=M_{d}(A_{t})$
+\end_inset
+
+ and 
+\begin_inset Formula $r=\min(17,(d-1)/2)$
+\end_inset
+
+.
+ For each fixed odd 
+\begin_inset Formula $d\ge1$
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+|A_{t}|=\Theta(t^{17}),\qquad|B_{d,t}|=\Theta(t^{r}),\qquad\max_{a\in B_{d,t}}|A_{t}\cap M_{d}^{-1}(a)|=O(t^{17-r}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Projection theorem.
+
+\series default
+ The nonnegative real triples 
+\begin_inset Formula $(t,x,y)$
+\end_inset
+
+ subject to the four length and sum equations form a fixed rational polyhedral cone.
+ Map its integer points by either
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+(t,x,y)\to(t,x-y),\qquad(t,x,y)\to(t,M_{d}(x-y)).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For the cubic restriction,
+ adjoin an integral coordinate 
+\begin_inset Formula $q$
+\end_inset
+
+ with 
+\begin_inset Formula $D_{3}=321q$
+\end_inset
+
+.
+ Add a sufficiently large integer multiple of 
+\begin_inset Formula $t$
+\end_inset
+
+ to each target coordinate other than 
+\begin_inset Formula $t$
+\end_inset
+
+ to put both real images in the nonnegative orthant.
+ For example 
+\begin_inset Formula $9t$
+\end_inset
+
+ suffices for each signed count and 
+\begin_inset Formula $9\cdot100^{j}t$
+\end_inset
+
+ for 
+\begin_inset Formula $D_{j}$
+\end_inset
+
+.
+ These translations are reversible at fixed 
+\begin_inset Formula $t$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Theorem 1.1 of 
+\begin_inset CommandInset href
+LatexCommand href
+name "Danny Nguyen and Igor Pak, Enumerating projections of integer points in unbounded polyhedra"
+target "https://arxiv.org/abs/1612.08030"
+literal "false"
+
+\end_inset
+
+ gives a short rational generating function for each set of 
+\series bold
+distinct
+\series default
+ images.
+ Keeping 
+\begin_inset Formula $t$
+\end_inset
+
+ separates scales.
+ Counting preimages instead would weight a symbol by every pair realizing it.
+\end_layout
+
+\begin_layout Standard
+The two counts are eventually quasipolynomial in 
+\begin_inset Formula $t$
+\end_inset
+
+.
+ Indeed,
+ the integer points of a rational polyhedral cone form a finitely generated monoid by Gordan's lemma,
+ and so does each image.
+ Only the zero element has degree 
+\begin_inset Formula $t=0$
+\end_inset
+
+.
+ The graded monoid algebra has one basis element per distinct image,
+ so its Hilbert series has denominator a product of factors 
+\begin_inset Formula $1-s^{k}$
+\end_inset
+
+ with 
+\begin_inset Formula $k>0$
+\end_inset
+
+.
+ Its coefficients are eventually polynomial on each residue class modulo a common period.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Upper bounds.
+
+\series default
+ The two constraints on 
+\begin_inset Formula $c$
+\end_inset
+
+ leave 17 free coordinates.
+ On the common kernel of the constant and linear rows the rank of 
+\begin_inset Formula $M_{d}$
+\end_inset
+
+ is 
+\begin_inset Formula $r$
+\end_inset
+
+,
+ by the independence just proved.
+ Each fiber lies in an affine space of dimension 
+\begin_inset Formula $17-r$
+\end_inset
+
+.
+ On a 
+\begin_inset Formula $k$
+\end_inset
+
+-dimensional affine space,
+ some 
+\begin_inset Formula $k$
+\end_inset
+
+ coordinate projections jointly determine every point.
+ Each coordinate is an integer of size 
+\begin_inset Formula $O(t)$
+\end_inset
+
+,
+ proving all upper bounds.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Lower bounds.
+
+\series default
+ Write 
+\begin_inset Formula $t=6a+s$
+\end_inset
+
+ with 
+\begin_inset Formula $0\le s<6$
+\end_inset
+
+.
+ Combine 
+\begin_inset Formula $a$
+\end_inset
+
+ copies of the positive pair with 
+\begin_inset Formula $s$
+\end_inset
+
+ copies of the padding pair.
+ Every coordinate is at least 
+\begin_inset Formula $a$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula $e_{v}$
+\end_inset
+
+ for the unit vector at weight 
+\begin_inset Formula $v$
+\end_inset
+
+.
+ For 
+\begin_inset Formula $v\in W\setminus\{1,2\}$
+\end_inset
+
+ set
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+u_{v}=e_{v}+(v-2)e_{1}-(v-1)e_{2}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+These 17 independent integer directions preserve length and sum.
+ Perturb the left vector by 
+\begin_inset Formula $\sum_{v}n_{v}(321u_{v})$
+\end_inset
+
+,
+ with each integer 
+\begin_inset Formula $|n_{v}|\le\epsilon t$
+\end_inset
+
+.
+ A sufficiently small fixed 
+\begin_inset Formula $\epsilon>0$
+\end_inset
+
+ keeps every coordinate nonnegative for all large 
+\begin_inset Formula $t$
+\end_inset
+
+.
+ The factor 321 preserves the cubic restriction.
+ The resulting symbols are distinct,
+ giving 
+\begin_inset Formula $\Omega(t^{17})$
+\end_inset
+
+ choices.
+ Restricting to 
+\begin_inset Formula $r$
+\end_inset
+
+ directions with independent moment images gives 
+\begin_inset Formula $\Omega(t^{r})$
+\end_inset
+
+ images.
+ This proves the estimates for all large scales.
+\end_layout
+
+\begin_layout Standard
+See 
+\begin_inset CommandInset href
+LatexCommand href
+name "Entropy of odd-moment observations"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md"
+literal "false"
+
+\end_inset
+
+ for the two entropy consequences.
+ Run 
+\family typewriter
+python3 verify_extensions.py
+\family default
+ from the repository root for the finite checks.
+\end_layout
+
+\end_body
+\end_document

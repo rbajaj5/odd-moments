@@ -1,0 +1,2023 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties false
+\origin unavailable
+\textclass article
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\pdf_quoted_options "urlcolor=blue"
+\papersize a4
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 20mm
+\topmargin 20mm
+\rightmargin 20mm
+\bottommargin 22mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip medskip
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Self-avoiding walks and the entropy of odd moments
+\end_layout
+
+\begin_layout Standard
+Use the 
+\begin_inset CommandInset href
+LatexCommand href
+name "same six signed symbols"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md#the-six-symbols"
+literal "false"
+
+\end_inset
+
+ as in the random scenery example.
+ The same degree-five map lets us compare two kinds of entropy.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Which words are possible?
+
+\series default
+ Using Grimmett and Li's results on self-avoiding walks,
+ we construct non-sofic shifts with the same degree-five image and a Cantor set of topological entropy losses.
+ Any prescribed finite window can have the same allowed words across the family.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+How much information is lost under a probability law?
+
+\series default
+ A family of measures supported on every one of these shifts has a percolation transition.
+ The measured loss is zero at and below the critical probability and positive above it,
+ even though the supports stay fixed for 
+\begin_inset Formula $0<p<1$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+In both constructions 
+\begin_inset Formula $M_{7}$
+\end_inset
+
+ preserves all information.
+ The time shift is by 
+\begin_inset Formula $\mathbb{Z}$
+\end_inset
+
+,
+ so 
+\begin_inset CommandInset href
+LatexCommand href
+name "the usual entropy rates equal the sofic entropy rates"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md"
+literal "false"
+
+\end_inset
+
+.
+ All logarithms are base two.
+ The results below are applications of the cited theorems.
+\end_layout
+
+\begin_layout Section
+One map on six letters
+\end_layout
+
+\begin_layout Standard
+In each doubleton,
+ give the symbol with parity bit 0 the positive sign and the one with bit 1 the negative sign.
+ Give the two singletons opposite signs of a third generator.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="2" columns="7">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Input
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $A$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $A^{-1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $B$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $B^{-1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $C$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $C^{-1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $M_{5}$
+\end_inset
+
+ label
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+3
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Thus 
+\begin_inset Formula $M_{5}$
+\end_inset
+
+ forgets the signs of 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $B$
+\end_inset
+
+ and retains that of 
+\begin_inset Formula $C$
+\end_inset
+
+.
+ The labels are the four actual moment vectors from the 
+\begin_inset CommandInset href
+LatexCommand href
+name "six-symbol table"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md#the-six-symbols"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Section
+A fixed image with varying topological entropy
+\end_layout
+
+\begin_layout Standard
+Take the groups 
+\begin_inset Formula $H_{J}$
+\end_inset
+
+ of 
+\begin_inset CommandInset href
+LatexCommand href
+name "Kassabov and Pak, Theorem 1.11 and §§3.1, 4.3"
+target "https://www.math.ucla.edu/~pak/papers/Nonamenable24.pdf"
+literal "false"
+
+\end_inset
+
+,
+ indexed by subsets 
+\begin_inset Formula $J$
+\end_inset
+
+ of the positive integers.
+ The four marked involutions 
+\begin_inset Formula $a,b,c,d$
+\end_inset
+
+ satisfy 
+\begin_inset Formula $bcd=1$
+\end_inset
+
+,
+ so the first three generate.
+ In 
+\begin_inset Formula $H_{J}\times\mathbb{Z}^{3}$
+\end_inset
+
+ form the subgroup
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+K_{J}=\langle A,B,C\rangle,\qquad A=(a,e_{1}),\quad B=(b,e_{2}),\quad C=(c,e_{3})
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where the 
+\begin_inset Formula $e_{i}$
+\end_inset
+
+ are the coordinate unit vectors.
+ The cubic coordinates keep the six directed steps distinct.
+ Let 
+\begin_inset Formula $X_{J}$
+\end_inset
+
+ consist of the bi-infinite words in these steps for which 
+\series bold
+no nonempty finite subword evaluates to the identity
+\series default
+.
+ Equivalently,
+ the successive vertices of the path are all different.
+ This shift is called the skeleton.
+\end_layout
+
+\begin_layout Subsection
+The common image
+\end_layout
+
+\begin_layout Standard
+The output 
+\begin_inset Formula $Y=M_{5}(X_{J})$
+\end_inset
+
+ is exactly the four-letter shift forbidding just 
+\begin_inset Formula $23$
+\end_inset
+
+ and 
+\begin_inset Formula $32$
+\end_inset
+
+.
+ These pairs are immediate reversals.
+ Conversely,
+ lift every 0 to 
+\begin_inset Formula $A$
+\end_inset
+
+ and every 1 to 
+\begin_inset Formula $B$
+\end_inset
+
+,
+ using the forced lifts of 2 and 3.
+ On any nonempty interval containing a 0 or 1,
+ the sum of the first two coordinates increases.
+ On any other interval the third coordinate moves strictly in one direction.
+ This constructs a bi-infinite lift.
+\end_layout
+
+\begin_layout Standard
+Grouping letters as 
+\begin_inset Formula $\{0,1\}$
+\end_inset
+
+ and 
+\begin_inset Formula $\{2,3\}$
+\end_inset
+
+ gives the transition counts and Perron root
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+T=\begin{pmatrix}2 & 2\\
+2 & 1
+\end{pmatrix},\qquad\lambda=\frac{3+\sqrt{17}}{2},\qquad h_{\mathrm{top}}(Y)=\log_{2}\lambda.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $c_{n}(J)$
+\end_inset
+
+ count length-
+\begin_inset Formula $n$
+\end_inset
+
+ self-avoiding walks from the identity in the six-generator Cayley graph and put 
+\begin_inset Formula $\mu_{J}=\lim_{n}c_{n}(J)^{1/n}$
+\end_inset
+
+.
+ By 
+\begin_inset CommandInset href
+LatexCommand href
+name "Aubrun and Bitar, Lemma 3.4"
+target "https://arxiv.org/abs/2402.13944"
+literal "false"
+
+\end_inset
+
+,
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+h_{\mathrm{top}}(X_{J})=\log_{2}\mu_{J},\qquad\Delta_{\mathrm{top}}(J)=\log_{2}(\mu_{J}/\lambda).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The lemma identifies exponential growth rates.
+ A finite self-avoiding walk need not extend to a bi-infinite one.
+\end_layout
+
+\begin_layout Subsection
+Where strictness and continuity enter
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Strictness.
+
+\series default
+ If 
+\begin_inset Formula $J\subsetneq J'$
+\end_inset
+
+,
+ the marked map 
+\begin_inset Formula $H_{J'}\to H_{J}$
+\end_inset
+
+ has nonamenable kernel.
+ Its product with the identity on 
+\begin_inset Formula $\mathbb{Z}^{3}$
+\end_inset
+
+ restricts to a surjection 
+\begin_inset Formula $K_{J'}\to K_{J}$
+\end_inset
+
+.
+ To see that its kernel is nontrivial,
+ take two noncommuting elements of the first kernel,
+ possible since abelian groups are amenable.
+ Lift each to 
+\begin_inset Formula $K_{J'}$
+\end_inset
+
+ using surjectivity onto 
+\begin_inset Formula $H_{J'}$
+\end_inset
+
+.
+ Their commutator has zero cubic coordinate and nonidentity first component,
+ and maps to the identity in 
+\begin_inset Formula $K_{J}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Apply 
+\begin_inset CommandInset href
+LatexCommand href
+name "Grimmett and Li, Strict inequalities for connective constants of transitive graphs, Theorem 3.8(a)"
+target "https://arxiv.org/abs/1301.3091"
+literal "false"
+
+\end_inset
+
+ to this normal kernel acting by left translations.
+ Distinct vertices in the same orbit are at least three steps apart.
+ Indeed a word of length one or two with zero cubic displacement must be an immediate reversal if it exists at all.
+ This is their type 3 case.
+ The quotient has six distinct neighbors at each vertex,
+ so the directed quotient counts the same walks as the ordinary Cayley graph downstairs.
+ Consequently
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+J\subsetneq J'\quad\Rightarrow\quad\mu_{J}<\mu_{J'}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Continuity.
+
+\series default
+ For a convergent sequence of membership vectors 
+\begin_inset Formula $J$
+\end_inset
+
+,
+ each fixed marked ball in 
+\begin_inset Formula $H_{J}$
+\end_inset
+
+ eventually stabilizes.
+ This passes to 
+\begin_inset Formula $K_{J}$
+\end_inset
+
+ by testing words in both coordinates.
+ The first cubic coordinate is a height function with edge increments bounded by one and a higher and lower neighbor at every vertex.
+ Left translations act freely and transitively and preserve height differences.
+ This gives a unimodular graph height function with common parameters 
+\begin_inset Formula $D=1,R=0$
+\end_inset
+
+.
+ By 
+\begin_inset CommandInset href
+LatexCommand href
+name "Grimmett and Li, Locality of connective constants, Theorem 5.1"
+target "https://arxiv.org/abs/1412.0150"
+literal "false"
+
+\end_inset
+
+,
+ 
+\begin_inset Formula $\mu_{J}$
+\end_inset
+
+ varies continuously.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Keep the allowed blocks fixed.
+
+\series default
+ Use the 
+\begin_inset CommandInset href
+LatexCommand href
+name "nested Cantor family"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md#a-cantor-set-of-entropy-losses"
+literal "false"
+
+\end_inset
+
+ of sets 
+\begin_inset Formula $J(r)$
+\end_inset
+
+.
+ The loss is continuous and strictly increasing in 
+\begin_inset Formula $r$
+\end_inset
+
+,
+ hence its image is a Cantor set.
+ Also 
+\begin_inset Formula $X_{J}\subseteq X_{J'}$
+\end_inset
+
+ when 
+\begin_inset Formula $J\subseteq J'$
+\end_inset
+
+ because a word nontrivial downstairs stays nontrivial upstairs.
+ Fix 
+\begin_inset Formula $L$
+\end_inset
+
+.
+ Each of the finitely many length-
+\begin_inset Formula $L$
+\end_inset
+
+ words can enter the language at most once along this chain.
+ Choose a smaller Cantor cylinder avoiding the finitely many cut points.
+ The actual allowed words through length 
+\begin_inset Formula $L$
+\end_inset
+
+ are now identical,
+ while the losses still form a Cantor set.
+ This argument concerns sets of words.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "earlier measured construction"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md#the-same-finite-blocks-can-hide-different-entropy-rates"
+literal "false"
+
+\end_inset
+
+ matches probabilities.
+\end_layout
+
+\begin_layout Subsection
+A uniform gap
+\end_layout
+
+\begin_layout Standard
+Every 
+\begin_inset Formula $\mu_{J}$
+\end_inset
+
+ lies strictly between 4 and 5.
+ For the lower bound,
+ concatenate blocks consisting of 
+\begin_inset Formula $A$
+\end_inset
+
+ followed by a planar self-avoiding walk of length 
+\begin_inset Formula $k\le6$
+\end_inset
+
+ in the 
+\begin_inset Formula $B,C$
+\end_inset
+
+ directions.
+ Each block enters a fresh plane,
+ and the 
+\begin_inset Formula $A$
+\end_inset
+
+ steps mark the boundaries uniquely.
+ These words extend in both directions by extra 
+\begin_inset Formula $A$
+\end_inset
+
+ steps.
+ The counts 
+\begin_inset Formula $b_{k}$
+\end_inset
+
+ of planar walks are
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="2" columns="8">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $k$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+6
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+\begin_inset Formula $b_{k}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+12
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+36
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+100
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+284
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+780
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The generating function for finite concatenations is 
+\begin_inset Formula $1/(1-P(z))$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $P(z)=\sum_{k=0}^{6}b_{k}z^{k+1}$
+\end_inset
+
+.
+ Since 
+\begin_inset Formula $P(1/4)=4271/4096>1$
+\end_inset
+
+,
+ it has a pole strictly before 
+\begin_inset Formula $1/4$
+\end_inset
+
+,
+ giving exponential growth greater than 4.
+\end_layout
+
+\begin_layout Standard
+For the upper bound,
+ the rank-three free group maps properly onto 
+\begin_inset Formula $K_{J}$
+\end_inset
+
+ since 
+\begin_inset Formula $A^{2}$
+\end_inset
+
+ and 
+\begin_inset Formula $C^{2}$
+\end_inset
+
+ commute in 
+\begin_inset Formula $K_{J}$
+\end_inset
+
+.
+ The same type 3 argument gives strict inequality from the free tree's connective constant 5.
+ Thus in bits per site
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\log_{2}(4/\lambda)<\Delta_{\mathrm{top}}(J)<\log_{2}(5/\lambda).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The two endpoints are approximately 0.167494 and 0.489422.
+\end_layout
+
+\begin_layout Subsection
+Every input shift is non-sofic
+\end_layout
+
+\begin_layout Standard
+For positive 
+\begin_inset Formula $m,n$
+\end_inset
+
+ consider 
+\begin_inset Formula $A^{2m}C^{2}A^{-2n}C^{-2}$
+\end_inset
+
+.
+ If 
+\begin_inset Formula $m=n$
+\end_inset
+
+ this word closes since the even powers have trivial 
+\begin_inset Formula $H_{J}$
+\end_inset
+
+ component.
+ If 
+\begin_inset Formula $m<n$
+\end_inset
+
+ the cubic projection is a simple path in the first and third coordinates.
+ Extend it to negative times by 
+\begin_inset Formula $C$
+\end_inset
+
+ steps entering the start from below and to positive times by 
+\begin_inset Formula $C^{-1}$
+\end_inset
+
+ steps leaving the endpoint downward.
+ The two tails have distinct first coordinates,
+ 0 and 
+\begin_inset Formula $2(m-n)<0$
+\end_inset
+
+,
+ and miss the interior.
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $m<m'$
+\end_inset
+
+ the suffix 
+\begin_inset Formula $C^{2}A^{-2m'}C^{-2}$
+\end_inset
+
+ therefore distinguishes the prefixes 
+\begin_inset Formula $A^{2m}$
+\end_inset
+
+ and 
+\begin_inset Formula $A^{2m'}$
+\end_inset
+
+.
+ No finite automaton recognizes this language.
+ Each input shift is non-sofic,
+ while the common image is a shift of finite type.
+\end_layout
+
+\begin_layout Section
+A measured phase transition on the same shifts
+\end_layout
+
+\begin_layout Standard
+Now keep the symbolic constraints fixed and vary the probability law.
+ We construct stationary measures 
+\begin_inset Formula $\nu_{p}$
+\end_inset
+
+ supported inside 
+\series bold
+every
+\series default
+ 
+\begin_inset Formula $X_{J}$
+\end_inset
+
+.
+ For 
+\begin_inset Formula $0<p<1$
+\end_inset
+
+ both the input support and its degree-five image are independent of 
+\begin_inset Formula $p$
+\end_inset
+
+.
+ These can be proper subsets of 
+\begin_inset Formula $X_{J}$
+\end_inset
+
+ and 
+\begin_inset Formula $Y$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula $\Delta(p)$
+\end_inset
+
+ for the measured entropy lost under 
+\begin_inset Formula $M_{5}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $p_{c}$
+\end_inset
+
+ be the nearest-neighbor bond percolation threshold on 
+\begin_inset Formula $\mathbb{Z}^{3}$
+\end_inset
+
+.
+ Give each open edge conductance 1,
+ each closed edge 0,
+ and write 
+\begin_inset Formula $\mathcal{C}_{\omega}$
+\end_inset
+
+ for the effective conductance from the origin to infinity.
+ Then
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\boxed{\Delta(p)=\frac{1}{18}\,\mathbb{E}_{p}\mathcal{C}_{\omega}},\qquad\begin{cases}
+\Delta(p)=0 & 0\le p\le p_{c},\\
+\Delta(p)>0 & p_{c}<p\le1.
+\end{cases}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In fact 
+\begin_inset Formula $\Delta(p)/p$
+\end_inset
+
+ increases strictly above 
+\begin_inset Formula $p_{c}$
+\end_inset
+
+.
+ This is a statement about entropy rates of measures,
+ independent of the topological gap just proved.
+\end_layout
+
+\begin_layout Subsection
+From actual moves to three-letter frames
+\end_layout
+
+\begin_layout Standard
+Open each bond independently with probability 
+\begin_inset Formula $p$
+\end_inset
+
+.
+ Give each lattice vertex an independent fair color,
+ independent of the bonds.
+ Start at the origin.
+ At each step propose a uniformly chosen neighbor and move there if the bond is open,
+ otherwise stay.
+ Sample the original environment without conditioning on an infinite cluster.
+\end_layout
+
+\begin_layout Standard
+The process of actual displacements and departure colors is stationary.
+ To see this,
+ let 
+\begin_inset Formula $\eta$
+\end_inset
+
+ include bonds and colors,
+ let 
+\begin_inset Formula $\tau_{e}$
+\end_inset
+
+ recenter at neighbor 
+\begin_inset Formula $e$
+\end_inset
+
+,
+ and write 
+\begin_inset Formula $a_{e}$
+\end_inset
+
+ for the indicator of the open bond to 
+\begin_inset Formula $e$
+\end_inset
+
+.
+ Translation invariance gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathbb{E}[a_{e}f(\tau_{e}\eta)]=\mathbb{E}[a_{-e}f(\eta)].
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Average over the six directions and add the holding terms 
+\begin_inset Formula $(1-a_{e})f(\eta)$
+\end_inset
+
+.
+ The original law is invariant for the environment viewed from the walker.
+ The stationary sequence of moves and colors therefore has a two-sided extension.
+\end_layout
+
+\begin_layout Standard
+Use the following code for 
+\series bold
+actual displacements
+\series default
+,
+ including holds.
+ The walk on the percolation cluster may revisit vertices.
+ The encoded path in the Cayley graph will be self-avoiding.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="2" columns="8">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Displacement
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Stay
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $+e_{1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $-e_{1}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $+e_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $-e_{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $+e_{3}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+\begin_inset Formula $-e_{3}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+Visible frame
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+010
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+011
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+012
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+013
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+001
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+021
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+031
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In each frame every 1 carries the departure color via the sign of 
+\begin_inset Formula $B$
+\end_inset
+
+.
+ Choose the sign of 
+\begin_inset Formula $A$
+\end_inset
+
+ once by an independent fair coin and use it for every 0 throughout the sequence.
+ Symbols 2 and 3 have unique lifts.
+ Finally choose the origin uniformly among the three phases of the concatenation,
+ making the process stationary under shifts by one symbol.
+\end_layout
+
+\begin_layout Standard
+Every interval containing a 0 has nonzero first-coordinate displacement.
+ An interval without a 0 lies in one frame,
+ contains only one sign of 
+\begin_inset Formula $B$
+\end_inset
+
+ and at most one 
+\begin_inset Formula $C$
+\end_inset
+
+ or 
+\begin_inset Formula $C^{-1}$
+\end_inset
+
+.
+ Its displacement is nonzero if it is nonempty.
+ This proves membership in every 
+\begin_inset Formula $X_{J}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Subsection
+How the range becomes an entropy rate
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $n$
+\end_inset
+
+ aligned frames the visible labels give all displacements.
+ They determine which of the 
+\begin_inset Formula $n$
+\end_inset
+
+ departure vertices coincide.
+ Conditional on this information,
+ a fair bit remains for each distinct departure vertex and one for the common sign of 
+\begin_inset Formula $A$
+\end_inset
+
+.
+ Every frame contains a 1,
+ so each such bit is observable in the input.
+ If 
+\begin_inset Formula $R_{n}$
+\end_inset
+
+ counts distinct departures,
+ the conditional block entropy is exactly 
+\begin_inset Formula $1+\mathbb{E}_{p}R_{n}$
+\end_inset
+
+.
+ Forgetting the phase costs at most 
+\begin_inset Formula $\log_{2}3$
+\end_inset
+
+ bits,
+ and partial end frames cost a bounded amount.
+ Thus
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\Delta(p)=\frac{1}{3}\lim_{n\to\infty}\frac{\mathbb{E}_{p}R_{n}}{n}=\frac{1}{3}\,\mathbb{E}_{p}P_{0}^{\omega}(T_{0}^{+}=\infty),
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where 
+\begin_inset Formula $T_{0}^{+}$
+\end_inset
+
+ is the first positive-time return,
+ with a hold at the origin counting as an immediate return.
+ The second equality counts each vertex at its last departure.
+ The resulting average of the no-return probabilities through times 
+\begin_inset Formula $0,\ldots,n-1$
+\end_inset
+
+ converges to the escape probability by stationarity and Cesàro convergence.
+\end_layout
+
+\begin_layout Standard
+Wire the boundary of a box of radius 
+\begin_inset Formula $R$
+\end_inset
+
+ and set potential 1 at the origin and 0 on the boundary.
+ The minimizing potential 
+\begin_inset Formula $f$
+\end_inset
+
+ at an interior point is the probability of hitting the origin before the boundary.
+ Set it to zero on components meeting neither.
+ The Dirichlet energy and total current are equal by harmonicity.
+ In particular
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathcal{C}_{R}=\sum_{x\sim0\,:\,\omega(0x)=1}(1-f(x))=6P_{0}^{\omega}(T_{\partial R}<T_{0}^{+}).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The last step sums over the six possible first proposals.
+ Increasing the boxes gives 
+\begin_inset Formula $\mathcal{C}_{R}\downarrow\mathcal{C}_{\omega}$
+\end_inset
+
+ and the probability decreases to the escape probability,
+ since a walk confined to a finite set cannot avoid its starting point forever with positive probability.
+ This proves the stated factor 
+\begin_inset Formula $1/18$
+\end_inset
+
+.
+ See 
+\begin_inset CommandInset href
+LatexCommand href
+name "Doyle and Snell, Random Walks and Electric Networks"
+target "https://arxiv.org/abs/math/0001057"
+literal "false"
+
+\end_inset
+
+ for the network principles.
+\end_layout
+
+\begin_layout Subsection
+Why the loss turns on
+\end_layout
+
+\begin_layout Itemize
+Below 
+\begin_inset Formula $p_{c}$
+\end_inset
+
+ the origin cluster is almost surely finite,
+ so the walk returns.
+\end_layout
+
+\begin_layout Itemize
+At 
+\begin_inset Formula $p_{c}$
+\end_inset
+
+ the same conclusion uses the separate 
+\begin_inset CommandInset href
+LatexCommand href
+name "critical cubic-lattice result"
+target "https://github.com/openai/math/blob/main/lean/docs/213.md"
+literal "false"
+
+\end_inset
+
+.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "Lean source"
+target "https://github.com/openai/math/blob/main/lean/OAI/Probability/CriticalZ3/Main.lean"
+literal "false"
+
+\end_inset
+
+ states this as 
+\family typewriter
+bond_critical_no_infinite
+\family default
+.
+\end_layout
+
+\begin_layout Itemize
+Above 
+\begin_inset Formula $p_{c}$
+\end_inset
+
+ the origin is in an infinite cluster with positive probability.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Grimmett, Kesten and Zhang, Random walk on the infinite cluster of the percolation model"
+target "https://doi.org/10.1007/BF01195881"
+literal "false"
+
+\end_inset
+
+ prove transience on the supercritical infinite cluster in dimension at least three.
+ Ignoring holds gives precisely the simple random walk on that cluster.
+ There is positive probability of moving on the first proposal and never returning.
+\end_layout
+
+\begin_layout Standard
+Every finite cylinder probability is a polynomial in 
+\begin_inset Formula $p$
+\end_inset
+
+.
+ A fixed block requires only finitely many proposals,
+ bonds,
+ colors and phases.
+ Every consistent assignment has positive probability throughout 
+\begin_inset Formula $0<p<1$
+\end_inset
+
+.
+ Thus the supports stay fixed,
+ and all finite block laws are analytic in the parameter.
+ The entropy loss cannot be real analytic at 
+\begin_inset Formula $p_{c}$
+\end_inset
+
+,
+ since it vanishes on a left interval but is positive to the right.
+\end_layout
+
+\begin_layout Subsection
+A quantitative thinning inequality
+\end_layout
+
+\begin_layout Standard
+For 
+\begin_inset Formula $0<p<q\le1$
+\end_inset
+
+,
+ put 
+\begin_inset Formula $r=p/q$
+\end_inset
+
+.
+ Then
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\Delta(p)\le r\Delta(q)-3r(1-r)^{5}\Delta(q)^{2}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In a wired box of radius at least two,
+ condition on the 
+\begin_inset Formula $q$
+\end_inset
+
+-network.
+ Keep each open edge independently with probability 
+\begin_inset Formula $r$
+\end_inset
+
+.
+ The old minimizing potential 
+\begin_inset Formula $f$
+\end_inset
+
+ is a trial function on the thinned network,
+ with conditional expected energy 
+\begin_inset Formula $r\mathcal{C}_{R}(q)$
+\end_inset
+
+,
+ counting undirected edges once.
+\end_layout
+
+\begin_layout Standard
+For each open edge from 0 to 
+\begin_inset Formula $x$
+\end_inset
+
+,
+ the probability it survives and every other edge at 
+\begin_inset Formula $x$
+\end_inset
+
+ disappears is at least 
+\begin_inset Formula $r(1-r)^{5}$
+\end_inset
+
+.
+ On that event reset 
+\begin_inset Formula $f(x)$
+\end_inset
+
+ to 1,
+ saving 
+\begin_inset Formula $(1-f(x))^{2}$
+\end_inset
+
+.
+ The savings add over surviving leaves.
+ By Cauchy–Schwarz the sum of the squared drops over the original open neighbors is at least 
+\begin_inset Formula $\mathcal{C}_{R}(q)^{2}/6$
+\end_inset
+
+.
+ Consequently
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathbb{E}[\mathcal{C}_{R}(p)\mid\omega_{q}]\le r\mathcal{C}_{R}(q)-\frac{r(1-r)^{5}}{6}\mathcal{C}_{R}(q)^{2}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Take expectations,
+ apply Jensen's inequality,
+ let 
+\begin_inset Formula $R$
+\end_inset
+
+ increase using 
+\begin_inset Formula $0\le\mathcal{C}_{R}\le6$
+\end_inset
+
+,
+ and divide by 18.
+ This gives the displayed bound and strict increase of 
+\begin_inset Formula $\Delta(p)/p$
+\end_inset
+
+ wherever the larger parameter has positive loss.
+\end_layout
+
+\begin_layout Section
+Reproduce the finite checks
+\end_layout
+
+\begin_layout Standard
+Run 
+\family typewriter
+python3 verify_walks.py
+\family default
+ from the repository root.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "verifier"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_walks.py"
+literal "false"
+
+\end_inset
+
+ checks the original moment labels,
+ the output counts through length eight,
+ the planar counts,
+ and all 
+\begin_inset Formula $7^{3}$
+\end_inset
+
+ three-frame strings with consistent colors and both global signs.
+\end_layout
+
+\begin_layout Standard
+For a short independent check let 
+\begin_inset Formula $s_{k}$
+\end_inset
+
+ be the probability of no return through time 
+\begin_inset Formula $k$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula $s_{0}=1$
+\end_inset
+
+,
+ 
+\begin_inset Formula $s_{1}=p$
+\end_inset
+
+,
+ 
+\begin_inset Formula $s_{2}=5p/6$
+\end_inset
+
+ and 
+\begin_inset Formula $s_{3}=5p/6-5p(1-p)/36$
+\end_inset
+
+.
+ A first return at time three requires a successful move,
+ a hold on one of five other bonds,
+ and the reverse proposal.
+ Hence
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathbb{E}_{p}R_{4}=1+\frac{91p+5p^{2}}{36}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The verifier samples no random numbers.
+ It branches exactly on each previously untested undirected bond and reuses that state on later proposals.
+ It checks this polynomial identity,
+ including 
+\begin_inset Formula $\mathbb{E}_{1/2}R_{4}=331/144$
+\end_inset
+
+.
+ The infinite-volume and Cantor-set statements use the proofs above.
+\end_layout
+
+\end_body
+\end_document

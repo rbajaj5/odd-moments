@@ -1,0 +1,1346 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties false
+\origin unavailable
+\textclass article
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "Liberation Serif"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf4
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\pdf_quoted_options "urlcolor=blue"
+\papersize a4
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 20mm
+\topmargin 20mm
+\rightmargin 20mm
+\bottommargin 22mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip medskip
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Odd moments and cancellation
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\lang hebrew
+לשם שמים
+\end_layout
+
+\begin_layout Standard
+How many odd power sums determine a multiset of positive numbers?
+ For multisets of size at most 
+\begin_inset Formula $d$
+\end_inset
+
+,
+ the first 
+\begin_inset Formula $d$
+\end_inset
+
+ odd power sums suffice.
+ For differences of two multisets,
+ the same method recovers exactly what survives cancellation.
+\end_layout
+
+\begin_layout Standard
+The finite example below has a sharp answer.
+ Among 326,298 pairs,
+ odd powers through degree seven distinguish all 266,583 signed multiplicity vectors.
+ Degree five falls short.
+\end_layout
+
+\begin_layout Standard
+Five extensions use the same 19 weights.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Larger multisets"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SCALING.md"
+literal "false"
+
+\end_inset
+
+ have lengths 
+\begin_inset Formula $4t,9t$
+\end_inset
+
+ and sum 
+\begin_inset Formula $112t$
+\end_inset
+
+ on each side.
+ Degree seven works exactly at 
+\begin_inset Formula $t=1,2$
+\end_inset
+
+.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "counterexample"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SCALING.md#a-collision-at-scale-three"
+literal "false"
+
+\end_inset
+
+ at 
+\begin_inset Formula $t=3$
+\end_inset
+
+ survives the cubic congruence and an extra parity bit.
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Degree 35 is sharp"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SCALING.md#why-35-is-sharp"
+literal "false"
+
+\end_inset
+
+ across all scales.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Entropy of odd-moment observations"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md"
+literal "false"
+
+\end_inset
+
+ applies work of Nguyen–Pak and Kassabov–Pak.
+ The degree-seven loss for uniform independent signed symbols grows as 
+\begin_inset Formula $14\log_{2}t+O(1)$
+\end_inset
+
+ bits per site.
+ At the original scale,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "two processes"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md#two-explicit-rates-with-matching-blocks"
+literal "false"
+
+\end_inset
+
+ have identical distributions on 12 consecutive sites yet have rates of 2 and 2.4 bits per site.
+ Degree five sends both to the same independent process.
+ Degree seven preserves each rate.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "The full entropy-loss interval"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SPECTRUM.md"
+literal "false"
+
+\end_inset
+
+ fixes that 12-site law and the complete degree-five output law.
+ Mixing processes realize every loss in 
+\begin_inset Formula $[0,211469/524288]$
+\end_inset
+
+ bits per site.
+ A single 13-site word identifies the parameter in this family.
+ A separate 
+\begin_inset CommandInset href
+LatexCommand href
+name "Cohen forcing argument"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SPECTRUM.md#what-cohen-forcing-adds"
+literal "false"
+
+\end_inset
+
+ gives a perfect set of parameters whose word probabilities and losses are jointly algebraically independent over the ground-model reals in the extension.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Quantum NLP and the entropy of two pairings"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md"
+literal "false"
+
+\end_inset
+
+ encodes the hidden bit in two nonorthogonal four-qubit states.
+ The sharp von Neumann entropy-loss interval for this encoding runs from zero to about 0.338929433 bits per site.
+ A 
+\begin_inset CommandInset href
+LatexCommand href
+name "rectangle of attainable pairs"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md#a-rectangle-of-attainable-pairs"
+literal "false"
+
+\end_inset
+
+ gives a 
+\begin_inset CommandInset href
+LatexCommand href
+name "Cohen forcing corollary"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md#algebraic-independence-in-a-cohen-extension"
+literal "false"
+
+\end_inset
+
+ for a measured word probability and the quantum loss.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Self-avoiding walks and percolation"
+target "https://github.com/rbajaj5/odd-moments/blob/main/WALKS.md"
+literal "false"
+
+\end_inset
+
+ builds on Grimmett–Li and Grimmett–Kesten–Zhang.
+ On six symbols the same degree-five image admits a Cantor set of topological entropy losses.
+ A family of probability measures on these shifts has zero loss up to the bond percolation threshold on 
+\begin_inset Formula $\mathbb{Z}^{3}$
+\end_inset
+
+ and positive loss above it.
+\end_layout
+
+\begin_layout Section
+Recovery from odd power sums
+\end_layout
+
+\begin_layout Standard
+Write 
+\begin_inset Formula $S_{j}(U)=\sum_{u\in U}u^{j}$
+\end_inset
+
+,
+ counting repetitions.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Proposition.
+
+\series default
+ Let 
+\begin_inset Formula $U$
+\end_inset
+
+ and 
+\begin_inset Formula $V$
+\end_inset
+
+ be multisets of at most 
+\begin_inset Formula $d$
+\end_inset
+
+ positive real numbers each.
+ If 
+\begin_inset Formula $S_{j}(U)=S_{j}(V)$
+\end_inset
+
+ for every odd 
+\begin_inset Formula $j$
+\end_inset
+
+ from 
+\begin_inset Formula $1$
+\end_inset
+
+ to 
+\begin_inset Formula $2d-1$
+\end_inset
+
+,
+ then 
+\begin_inset Formula $U=V$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Proof.
+
+\series default
+ Put 
+\begin_inset Formula $P_{U}(z)=\prod_{u\in U}(1+uz)$
+\end_inset
+
+.
+ Taking formal logarithms gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\log\frac{P_{U}(z)}{P_{U}(-z)}=2\sum_{k\ge0}\frac{S_{2k+1}(U)}{2k+1}z^{2k+1}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The logarithms for 
+\begin_inset Formula $U$
+\end_inset
+
+ and 
+\begin_inset Formula $V$
+\end_inset
+
+ agree through degree 
+\begin_inset Formula $2d$
+\end_inset
+
+ because all even coefficients vanish.
+ Exponentiating and clearing denominators shows that
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+P_{U}(z)P_{V}(-z)-P_{V}(z)P_{U}(-z)
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+is divisible by 
+\begin_inset Formula $z^{2d+1}$
+\end_inset
+
+.
+ Its degree is at most 
+\begin_inset Formula $2d$
+\end_inset
+
+,
+ so it vanishes identically.
+ Comparing the negative roots with multiplicities gives 
+\begin_inset Formula $U=V$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Modular version.
+
+\series default
+ Let 
+\begin_inset Formula $p>2d$
+\end_inset
+
+ be prime and take entries from the integers in 
+\begin_inset Formula $(0,p/2)$
+\end_inset
+
+.
+ Equality of the same sums modulo 
+\begin_inset Formula $p$
+\end_inset
+
+ determines the multiset.
+ The logarithm and exponential truncated through degree 
+\begin_inset Formula $2d$
+\end_inset
+
+ have invertible denominators.
+ No two allowed residues are negatives of one another,
+ so the factors 
+\begin_inset Formula $1+uz$
+\end_inset
+
+ and 
+\begin_inset Formula $1-vz$
+\end_inset
+
+ are coprime over the field of 
+\begin_inset Formula $p$
+\end_inset
+
+ elements.
+\end_layout
+
+\begin_layout Standard
+The degree bound is sharp for triples.
+ The triples 
+\begin_inset Formula $(1,5,5)$
+\end_inset
+
+ and 
+\begin_inset Formula $(2,3,6)$
+\end_inset
+
+ both sum to 11 and have cubic sum 251.
+ Their fifth sums are 6,251 and 8,051.
+\end_layout
+
+\begin_layout Section
+What survives cancellation?
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $m_{X}(v)$
+\end_inset
+
+ be the multiplicity of 
+\begin_inset Formula $v$
+\end_inset
+
+ in 
+\begin_inset Formula $X$
+\end_inset
+
+.
+ For an ordered pair 
+\begin_inset Formula $(X,Y)$
+\end_inset
+
+ define
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+c(v)=m_{X}(v)-m_{Y}(v),\qquad D_{j}=S_{j}(X)-S_{j}(Y)=\sum_{v}c(v)v^{j}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Adding the same multiset to both sides preserves every 
+\begin_inset Formula $D_{j}$
+\end_inset
+
+.
+ Conversely,
+ if the two sizes are bounded by 
+\begin_inset Formula $a$
+\end_inset
+
+ and 
+\begin_inset Formula $b$
+\end_inset
+
+,
+ the first 
+\begin_inset Formula $a+b$
+\end_inset
+
+ odd differences determine 
+\begin_inset Formula $c$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+To see this,
+ suppose 
+\begin_inset Formula $(X,Y)$
+\end_inset
+
+ and 
+\begin_inset Formula $(X',Y')$
+\end_inset
+
+ agree on those differences.
+ Then the multiset unions 
+\begin_inset Formula $X\sqcup Y'$
+\end_inset
+
+ and 
+\begin_inset Formula $X'\sqcup Y$
+\end_inset
+
+ agree on the corresponding odd sums.
+ Each has size at most 
+\begin_inset Formula $a+b$
+\end_inset
+
+.
+ By the proposition the two unions are equal,
+ which gives the same signed multiplicity at each value.
+\end_layout
+
+\begin_layout Section
+A sharp finite example
+\end_layout
+
+\begin_layout Standard
+Take the positive integers with exactly one nonzero decimal digit.
+ Require both multisets to sum to 112,
+ with four entries in 
+\begin_inset Formula $X$
+\end_inset
+
+ and nine in 
+\begin_inset Formula $Y$
+\end_inset
+
+.
+ The only possible weights are 1 through 9,
+ the multiples of 10 through 90,
+ and 100.
+\end_layout
+
+\begin_layout Standard
+There are 51 choices for 
+\begin_inset Formula $X$
+\end_inset
+
+ and 6,398 for 
+\begin_inset Formula $Y$
+\end_inset
+
+.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "verifier"
+target "https://github.com/rbajaj5/odd-moments/blob/main/odd_moments.py"
+literal "false"
+
+\end_inset
+
+ enumerates their Cartesian product and counts distinct vectors of moment differences.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="2">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Odd degrees retained
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Distinct vectors
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1,
+ 3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+49,074
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1,
+ 3,
+ 5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+266,083
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1,
+ 3,
+ 5,
+ 7
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+266,583
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The verifier also counts the distinct vectors 
+\begin_inset Formula $c$
+\end_inset
+
+ directly.
+ Since the moment differences are functions of 
+\begin_inset Formula $c$
+\end_inset
+
+,
+ equality of the two counts at degree seven proves injectivity on this finite family.
+\end_layout
+
+\begin_layout Standard
+Here is an explicit obstruction at degree five.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="3" columns="5">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Entries
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+First sum
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Third sum
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Fifth sum
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Seventh sum
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1,
+ 4,
+ 4,
+ 4,
+ 6,
+ 6,
+ 8
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+33
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1,137
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+51,393
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+2,706,177
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+3,
+ 3,
+ 3,
+ 3,
+ 7,
+ 7,
+ 7
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+33
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1,137
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+51,393
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+2,479,377
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Append 9 and 70 to each row to obtain two admissible choices for 
+\begin_inset Formula $Y$
+\end_inset
+
+.
+ Use the same 
+\begin_inset Formula $X$
+\end_inset
+
+ in both pairs.
+ The differences agree through odd degree five and diverge at degree seven.
+\end_layout
+
+\begin_layout Section
+The Eisenstein ideal at level 3853
+\end_layout
+
+\begin_layout Standard
+For prime 
+\begin_inset Formula $N\ge5$
+\end_inset
+
+,
+ let 
+\begin_inset Formula $\mathbb{T}$
+\end_inset
+
+ be the integral Hecke algebra on weight-two cusp forms for 
+\begin_inset Formula $\Gamma_{0}(N)$
+\end_inset
+
+.
+ The Eisenstein ideal 
+\begin_inset Formula $I$
+\end_inset
+
+ is generated by 
+\begin_inset Formula $1+w_{N}$
+\end_inset
+
+ and 
+\begin_inset Formula $T_{\ell}-(1+\ell)$
+\end_inset
+
+ for primes 
+\begin_inset Formula $\ell\ne N$
+\end_inset
+
+,
+ where 
+\begin_inset Formula $w_{N}$
+\end_inset
+
+ is the Atkin–Lehner involution.
+\end_layout
+
+\begin_layout Standard
+Write 
+\begin_inset Formula $n$
+\end_inset
+
+ for the numerator of 
+\begin_inset Formula $(N-1)/12$
+\end_inset
+
+ in lowest terms.
+ The prime-level index theorem gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathbb{T}/I\cong\mathbb{Z}/n\mathbb{Z}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+See 
+\begin_inset CommandInset href
+LatexCommand href
+name "Modular curves and the Eisenstein ideal"
+target "https://doi.org/10.1007/BF02684339"
+literal "false"
+
+\end_inset
+
+,
+ 
+\emph on
+Publ.
+ Math.
+ IHÉS
+\emph default
+ 
+\series bold
+47
+\series default
+ (1977),
+ chapter II,
+ §9,
+ pp.
+ 95–96,
+ Proposition (9.7).
+\end_layout
+
+\begin_layout Standard
+Trial division through 
+\begin_inset Formula $62=\lfloor\sqrt{3853}\rfloor$
+\end_inset
+
+ confirms that 
+\begin_inset Formula $3853$
+\end_inset
+
+ is prime.
+ Thus
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+[\mathbb{T}:I]=\frac{3853-1}{12}=321=3\cdot107.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The Chinese remainder theorem now gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathbb{T}/I\cong\mathbb{Z}/321\mathbb{Z}\cong\mathbb{F}_{3}\times\mathbb{F}_{107}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Application to cubic differences.
+
+\series default
+ View 
+\begin_inset Formula $D_{3}$
+\end_inset
+
+ as a scalar in this quotient.
+ Every pair in the finite example has 
+\begin_inset Formula $D_{1}=0$
+\end_inset
+
+,
+ so 
+\begin_inset Formula $v^{3}\equiv v\pmod 3$
+\end_inset
+
+ gives 
+\begin_inset Formula $D_{3}\equiv0\pmod 3$
+\end_inset
+
+.
+ The remaining condition is 
+\begin_inset Formula $107\mid D_{3}$
+\end_inset
+
+.
+ Exactly 
+\series bold
+3,090 of the 326,298 ordered pairs
+\series default
+ satisfy it.
+ None has 
+\begin_inset Formula $D_{3}=0$
+\end_inset
+
+ over the integers.
+\end_layout
+
+\begin_layout Standard
+The verifier evaluates the index formula and checks the congruences directly.
+ The structure of the Hecke quotient follows from the cited theorem.
+\end_layout
+
+\begin_layout Section
+Reproduce the counts
+\end_layout
+
+\begin_layout Standard
+Run from the repository root with Python 3.10 or newer.
+ The verifier uses only the standard library and exact integer arithmetic.
+\end_layout
+
+\begin_layout LyX-Code
+python3 odd_moments.py
+\end_layout
+
+\begin_layout Standard
+Expected output
+\end_layout
+
+\begin_layout LyX-Code
+Pairs:
+ 326298
+\end_layout
+
+\begin_layout LyX-Code
+Signed multiplicity vectors:
+ 266583
+\end_layout
+
+\begin_layout LyX-Code
+Distinct vectors through degrees 1,
+ 3,
+ 5,
+ 7:
+ [1,
+ 49074,
+ 266083,
+ 266583]
+\end_layout
+
+\begin_layout LyX-Code
+Smallest sufficient odd degree in this family:
+ 7
+\end_layout
+
+\begin_layout LyX-Code
+Eisenstein index at level 3853:
+ 321
+\end_layout
+
+\begin_layout LyX-Code
+Pairs with cubic difference zero in the quotient:
+ 3090
+\end_layout
+
+\begin_layout Section
+Verify the extensions
+\end_layout
+
+\begin_layout Standard
+Run the 
+\begin_inset CommandInset href
+LatexCommand href
+name "additional verifier"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_extensions.py"
+literal "false"
+
+\end_inset
+
+ from the repository root with assertions enabled.
+\end_layout
+
+\begin_layout LyX-Code
+python3 verify_extensions.py
+\end_layout
+
+\begin_layout Standard
+It checks the scale-three collision,
+ both scale-two searches,
+ a degree-33 collision separated at degree 35,
+ the scale-one fibers and the finite random-walk calculations.
+ It uses only the Python standard library.
+ The counting asymptotics,
+ the limiting entropy rates and the 
+\begin_inset CommandInset href
+LatexCommand href
+name "Cantor set of losses"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md#a-cantor-set-of-entropy-losses"
+literal "false"
+
+\end_inset
+
+ are proved in the notes.
+\end_layout
+
+\begin_layout Standard
+Run 
+\family typewriter
+python3 verify_spectrum.py
+\family default
+ for the 
+\begin_inset CommandInset href
+LatexCommand href
+name "interval checks"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_spectrum.py"
+literal "false"
+
+\end_inset
+
+.
+ The verifier computes the upper endpoint by exhaustive enumeration and a return recurrence,
+ then checks the 13-site word.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "proof and audit guide"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SPECTRUM.md#how-to-check-the-argument"
+literal "false"
+
+\end_inset
+
+ separate the finite checks from the limiting and set-theoretic arguments.
+\end_layout
+
+\begin_layout Standard
+Run 
+\family typewriter
+python3 verify_quantum.py
+\family default
+ for the 
+\begin_inset CommandInset href
+LatexCommand href
+name "quantum checks"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_quantum.py"
+literal "false"
+
+\end_inset
+
+,
+ including the singlet overlap,
+ an exact enclosure for the upper endpoint and the thirteen-site measurement.
+ See the 
+\begin_inset CommandInset href
+LatexCommand href
+name "audit guide"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md#audit-guide"
+literal "false"
+
+\end_inset
+
+ for the scope of these checks.
+\end_layout
+
+\begin_layout Standard
+Run 
+\family typewriter
+python3 verify_walks.py
+\family default
+ for the 
+\begin_inset CommandInset href
+LatexCommand href
+name "walk checks"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_walks.py"
+literal "false"
+
+\end_inset
+
+,
+ including the planar walk counts,
+ the seven possible displacement codes and the exact number of distinct sites expected across four departures.
+\end_layout
+
+\end_body
+\end_document

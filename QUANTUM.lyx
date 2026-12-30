@@ -1,0 +1,1538 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties false
+\origin unavailable
+\textclass article
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\pdf_quoted_options "urlcolor=blue"
+\papersize a4
+\use_geometry true
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 20mm
+\topmargin 20mm
+\rightmargin 20mm
+\bottommargin 22mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation skip
+\defskip medskip
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Quantum NLP and the entropy of two pairings
+\end_layout
+
+\begin_layout Standard
+A quantum encoding of the 
+\begin_inset CommandInset href
+LatexCommand href
+name "six-symbol odd-moments example"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SPECTRUM.md"
+literal "false"
+
+\end_inset
+
+ gives an exact entropy interval.
+ It also gives a way to vary a measurable word probability and the entropy rate independently.
+ The calculations below concern a synthetic,
+ grammar-directed encoding.
+ The parse is supplied.
+ No language model was trained.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Main results.
+
+\series default
+ With the twelve-site input law and the entire degree-five label process fixed,
+ the 
+\begin_inset CommandInset href
+LatexCommand href
+name "entropy-loss interval"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md#a-sharp-interval"
+literal "false"
+
+\end_inset
+
+ for two singlet pairings has upper endpoint approximately 0.338929433 bits per site.
+ The probability of a 
+\begin_inset CommandInset href
+LatexCommand href
+name "thirteen-site measurement event"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md#a-measured-word"
+literal "false"
+
+\end_inset
+
+ and the entropy loss can jointly attain every pair in a specific rectangle.
+ That rectangle gives a 
+\begin_inset CommandInset href
+LatexCommand href
+name "perfect-set result after adding one Cohen real"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md#algebraic-independence-in-a-cohen-extension"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+The statements are proposed deductions for this model.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "audit guide"
+target "https://github.com/rbajaj5/odd-moments/blob/main/QUANTUM.md#audit-guide"
+literal "false"
+
+\end_inset
+
+ lists the proof steps and finite checks separately.
+\end_layout
+
+\begin_layout Section
+Two ways to connect four legs
+\end_layout
+
+\begin_layout Standard
+Imagine two rank-one global shtukas with two elementary modifications each.
+ For this example a plus sign raises the degree by one and a minus sign lowers it by one.
+ Each object must end at its original degree because the final bundle is a Frobenius twist in the base direction.
+ Use this necessary condition as a local rule.
+ With the 
+\series bold
+same ordered signs
+\series default
+ 
+\begin_inset Formula $+,-,-,+$
+\end_inset
+
+,
+ pairing positions 
+\begin_inset Formula $(1,2),(3,4)$
+\end_inset
+
+ gives two balanced pairs.
+ Pairing 
+\begin_inset Formula $(1,4),(2,3)$
+\end_inset
+
+ gives totals 
+\begin_inset Formula $+2,-2$
+\end_inset
+
+ and fails.
+ The sum over all four positions is zero in both cases.
+ This example tests a supplied degree rule.
+ The two quantum states below encode the two possible groupings,
+ before any signs are read.
+\end_layout
+
+\begin_layout Standard
+To encode the pairing itself,
+ use 
+\begin_inset Formula $0$
+\end_inset
+
+ for plus and 
+\begin_inset Formula $1$
+\end_inset
+
+ for minus.
+ Assign a singlet to each pair and retain the original wire order.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+|s\rangle=\frac{|01\rangle-|10\rangle}{\sqrt{2}},\qquad|A\rangle=|s\rangle_{12}|s\rangle_{34},\qquad|B\rangle=|s\rangle_{14}|s\rangle_{23}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A swap of wires 2 and 4 changes one state to the other up to global phase.
+ The relative minus sign in a singlet is a modeling choice.
+ The degree constraint alone does not prescribe a phase.
+ Each pair has opposite signs when read in the computational basis.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features booktabs="true" tabularvalignment="middle">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<column alignment="right" valignment="top" width="0pt">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Measurement outcome
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Probability under A
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+\size small
+Probability under B
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0110 or 1001
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1/2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0011 or 1100
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1/2
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+0101 or 1010
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1/2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size small
+1/2
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The two states have absolute inner product 
+\begin_inset Formula $r=1/2$
+\end_inset
+
+.
+ Their pure-state projectors do not commute.
+ As a coherence check,
+ the expected product of the first two Pauli 
+\begin_inset Formula $X$
+\end_inset
+
+ outcomes is 
+\begin_inset Formula $-1$
+\end_inset
+
+ for A and 
+\begin_inset Formula $0$
+\end_inset
+
+ for B.
+ Removing the off-diagonal entries in the computational basis gives zero for both.
+ A computational-basis measurement alone cannot detect that loss of coherence.
+\end_layout
+
+\begin_layout Standard
+This is inspired by compositional quantum NLP,
+ where syntax determines how a tensor network is assembled.
+ The four wires are a semantic representation of a specified grouping.
+ The construction supplies neither an English parser nor a test of whether an LLM has learned the definition of a shtuka.
+\end_layout
+
+\begin_layout Section
+The class of processes
+\end_layout
+
+\begin_layout Standard
+Keep the 
+\begin_inset CommandInset href
+LatexCommand href
+name "four visible degree-five labels"
+target "https://github.com/rbajaj5/odd-moments/blob/main/ENTROPY.md#the-six-symbols"
+literal "false"
+
+\end_inset
+
+ independent and uniform at all times.
+ Labels 0 and 1 have two possible underlying symbols,
+ indexed by a bit.
+ Call these positions exposed.
+ Labels 2 and 3 have one symbol each.
+ At an exposed site encode bit 0 by A and bit 1 by B.
+ At other sites use a fixed pure state.
+ Keep the label in a separate orthogonal register.
+ For each classical string take the tensor product of the site states,
+ then average over strings.
+ In symbols,
+ if 
+\begin_inset Formula $i(x)$
+\end_inset
+
+ denotes the label of symbol 
+\begin_inset Formula $x$
+\end_inset
+
+ and 
+\begin_inset Formula $L_{x}$
+\end_inset
+
+ its leg state,
+ the sitewise encoding is
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+x\to|i(x)\rangle\langle i(x)|\otimes|L_{x}\rangle\langle L_{x}|.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Here 
+\begin_inset Formula $L_{x}$
+\end_inset
+
+ denotes a unit vector.
+ The code is a second step applied to the classical symbols.
+ For nonorthogonal codewords there is no claim that degree seven can be read perfectly from the quantum register.
+\end_layout
+
+\begin_layout Standard
+Fix the classical input law of every twelve consecutive sites as follows.
+ Read labels 
+\begin_inset Formula $0,1,2,3$
+\end_inset
+
+ as the directions 
+\begin_inset Formula $u,u^{-1},v,v^{-1}$
+\end_inset
+
+ of a walk on the free group with two generators.
+ Use the departure vertex at each step.
+ Give each distinct exposed vertex an independent fair bit and reuse its bit on every exposure there in this window.
+ We allow 
+\series bold
+all stationary classical extensions
+\series default
+ of this law with the specified full label process,
+ followed by the fixed encoding.
+ Hence the twelve-site density matrices coincide as well.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $\rho_{n}$
+\end_inset
+
+ be the encoded block state and 
+\begin_inset Formula $S$
+\end_inset
+
+ the base-two von Neumann entropy.
+ Discard the four leg qubits per site and keep the label register.
+ The entropy loss in bits per site is
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+F=\lim_{n\to\infty}\frac{S(\rho_{n})-2n}{n}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Stationarity and subadditivity give the limit.
+ Orthogonality of the labels makes the numerator exactly the average entropy of the leg state conditional on the label string.
+ It is nonnegative.
+ For these pure product codewords this conditional quantity is also a Holevo information.
+ It need not equal the information extracted by a chosen measurement.
+ We allow entanglement within a site through the singlets.
+ We do not optimize over arbitrary entangled extensions across sites.
+\end_layout
+
+\begin_layout Section
+A sharp interval
+\end_layout
+
+\begin_layout Standard
+Put 
+\begin_inset Formula $h_{2}(x)=-x\log_{2}x-(1-x)\log_{2}(1-x)$
+\end_inset
+
+ with the usual endpoint convention.
+ For either the singlet pair above or any two fixed pure states of absolute overlap 
+\begin_inset Formula $0\le r\le1$
+\end_inset
+
+,
+ the exact attainable interval is 
+\begin_inset Formula $[0,M(r)]$
+\end_inset
+
+.
+ Set 
+\begin_inset Formula $C=211469/524288$
+\end_inset
+
+ and 
+\begin_inset Formula $p=2C$
+\end_inset
+
+.
+ The upper endpoint is
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+M(r)=C\sum_{k=1}^{\infty}p(1-p)^{k-1}h_{2}\left(\frac{1+r^{k}}{2}\right).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Every value has a mixing realization.
+ Orthogonal codewords recover 
+\begin_inset Formula $M(0)=C$
+\end_inset
+
+.
+ Identical codewords give 
+\begin_inset Formula $M(1)=0$
+\end_inset
+
+.
+ For the two singlet pairings the verifier encloses 
+\begin_inset Formula $M(1/2)$
+\end_inset
+
+ between 
+\series bold
+0.33892943290817749602
+\series default
+ and 
+\series bold
+0.33892943290817749603
+\series default
+ bits per site.
+\end_layout
+
+\begin_layout Subsection
+Why the exponent is the cluster size
+\end_layout
+
+\begin_layout Standard
+On the two-sided walk,
+ link consecutive exposures at a common vertex whenever their gap is at most 11 steps.
+ These links are determined by the labels.
+ A cluster is a connected component of these links on exposure times.
+ The prescribed law forces a single bit throughout a cluster,
+ even when it stretches across many windows.
+\end_layout
+
+\begin_layout Standard
+Conditional on any label block,
+ a cluster of size 
+\begin_inset Formula $k$
+\end_inset
+
+ wholly inside it has a mixture of two pure tensor powers of overlap 
+\begin_inset Formula $r^{k}$
+\end_inset
+
+.
+ If one has probability 
+\begin_inset Formula $t$
+\end_inset
+
+,
+ the two eigenvalues of the weighted Gram matrix have sum 1 and product 
+\begin_inset Formula $t(1-t)(1-r^{2k})$
+\end_inset
+
+.
+ These are the eigenvalues of the mixture up to zero eigenvalues.
+ Its entropy is largest at 
+\begin_inset Formula $t=1/2$
+\end_inset
+
+.
+ The maximum is 
+\begin_inset Formula $g(k)=h_{2}((1+r^{k})/2)$
+\end_inset
+
+.
+ This bound needs no assumption about the bits given a long label block.
+ Subadditivity bounds the joint entropy by the sum over clusters.
+ At either boundary at most eleven links can cross the cut,
+ so truncating clusters changes the sum by a bounded amount.
+\end_layout
+
+\begin_layout Subsection
+Counting clusters
+\end_layout
+
+\begin_layout Standard
+Conditional on an exposed departure,
+ let 
+\begin_inset Formula $u_{j}$
+\end_inset
+
+ be the probability of no further exposure at that vertex during the next 
+\begin_inset Formula $j$
+\end_inset
+
+ steps.
+ Write 
+\begin_inset Formula $R_{i}$
+\end_inset
+
+ for the ordinary tree return probability at step 
+\begin_inset Formula $i$
+\end_inset
+
+.
+ Conditioning on initial exposure does not change a return probability,
+ by symmetry.
+ At a return the next direction is independently exposed with probability 
+\begin_inset Formula $1/2$
+\end_inset
+
+.
+ Decomposition by the last exposed visit through step 
+\begin_inset Formula $j$
+\end_inset
+
+ gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+u_{0}=1,\qquad u_{j}=1-\sum_{i=1}^{j}(R_{i}/2)u_{j-i}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Compute 
+\begin_inset Formula $R_{i}$
+\end_inset
+
+ by a radial walk moving from zero to one with certainty and otherwise inward with probability 
+\begin_inset Formula $1/4$
+\end_inset
+
+.
+ Then 
+\begin_inset Formula $u_{11}=211469/262144=p$
+\end_inset
+
+.
+ Cluster ends have intensity 
+\begin_inset Formula $p/2=C$
+\end_inset
+
+ because half of all sites are exposed.
+ By stationarity the same holds for starts,
+ or count starts and ends in a block and bound the boundary discrepancy.
+\end_layout
+
+\begin_layout Standard
+At a start the outgoing direction is uniform on the two exposed choices.
+ Its status as a start depends only on past labels and its exposure flag.
+ At the next same-vertex exposure within 11 steps,
+ the new direction is again conditionally uniform on the exposed choices.
+ The walk restarts from there.
+ Thus the chance of stopping after each member is 
+\begin_inset Formula $p$
+\end_inset
+
+,
+ giving size distribution 
+\begin_inset Formula $p(1-p)^{k-1}$
+\end_inset
+
+.
+ Infinite forward chains have probability zero,
+ as do infinite backward chains by stationarity and the same finite-chain counts.
+ More explicitly,
+ the probability of having at least 
+\begin_inset Formula $j$
+\end_inset
+
+ predecessors along these links equals that of having at least 
+\begin_inset Formula $j$
+\end_inset
+
+ successors.
+ Sum the probabilities of a chain of 
+\begin_inset Formula $j$
+\end_inset
+
+ links over the possible displacements of its other endpoint and translate each event by that displacement.
+\end_layout
+
+\begin_layout Standard
+Let 
+\begin_inset Formula $\mathcal{C}_{n}$
+\end_inset
+
+ be the clusters formed using just the labels in an 
+\begin_inset Formula $n$
+\end_inset
+
+-site block.
+ Summing the full cluster rewards over starts in the block gives exactly 
+\begin_inset Formula $nC$
+\end_inset
+
+ times the mean reward by stationarity.
+ Only clusters crossing one of the two cuts can alter the sum,
+ with at most eleven crossing links per cut and 
+\begin_inset Formula $0\le g\le1$
+\end_inset
+
+.
+ Hence
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\mathbb{E}\sum_{D\in\mathcal{C}_{n}}g(|D|)=nC\sum_{k\ge1}p(1-p)^{k-1}g(k)+O(1).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+This proves the upper bound without requiring independence between the clusters.
+\end_layout
+
+\begin_layout Subsection
+Why every intermediate value occurs
+\end_layout
+
+\begin_layout Standard
+Use the 
+\begin_inset CommandInset href
+LatexCommand href
+name "recurrent walk in the original proof"
+target "https://github.com/rbajaj5/odd-moments/blob/main/SPECTRUM.md#a-recurrent-walk-with-the-same-local-laws"
+literal "false"
+
+\end_inset
+
+.
+ To recall the construction,
+ complete right translation by each generator on the radius-five tree ball to a permutation of its 485 words.
+ Use these permutations paired with 
+\begin_inset Formula $+1$
+\end_inset
+
+ in a direct product with the integers,
+ and use their inverses for the negative steps.
+ For a nonempty reduced word of length at most ten,
+ split it into two parts of length at most five.
+ Acting on the inverse of the first part takes it to the second part,
+ a distinct point.
+ Odd words cannot return in the integer coordinate.
+ Hence the tests for equality at gaps at most eleven are exactly the tree tests.
+ The level coordinate is a simple symmetric walk and each level has finitely many states,
+ so the expected number of visited vertices in 
+\begin_inset Formula $n$
+\end_inset
+
+ steps is 
+\begin_inset Formula $O(\sqrt{n})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Conditional on the labels of a finite interval,
+ at each vertex start the first exposed visit with an independent fair bit.
+ At later exposed visits to that vertex copy the last bit for gaps at most 11,
+ flip it with probability 
+\begin_inset Formula $a$
+\end_inset
+
+ at gap 12 and with probability 
+\begin_inset Formula $b$
+\end_inset
+
+ at larger gaps.
+ All flip choices are independent and 
+\begin_inset Formula $0\le a,b\le1/2$
+\end_inset
+
+.
+ Write 
+\begin_inset Formula $F(a,b)$
+\end_inset
+
+ for the resulting rate at fixed 
+\begin_inset Formula $r$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Each transition preserves the fair law.
+ Restricting a time interval removes a prefix and suffix of each visited chain.
+ Its remaining first bit is still fair,
+ and recentering the walk preserves coincidences.
+ This proves consistency and stationarity.
+ Every twelve-site law is unchanged.
+ Two distant cylinder events are conditionally independent when their blocks have no common exposed vertex.
+ Their conditional marginal probabilities depend only on the respective local labels,
+ which are independent.
+ For fixed block lengths the covariance is therefore bounded by the probability of a shared vertex,
+ which is 
+\begin_inset Formula $O(n^{-1/2})$
+\end_inset
+
+ at separation 
+\begin_inset Formula $n$
+\end_inset
+
+ by the integer projection.
+ The classical process is mixing,
+ and sitewise encoding preserves mixing of local observables.
+\end_layout
+
+\begin_layout Standard
+At 
+\begin_inset Formula $(a,b)=(0,0)$
+\end_inset
+
+ one bit per distinct exposed vertex suffices.
+ The entropy is bounded above by the entropy of these classical choices,
+ which is sublinear.
+ At 
+\begin_inset Formula $(1/2,1/2)$
+\end_inset
+
+ every cluster has its own independent fair bit,
+ attaining the upper bound.
+\end_layout
+
+\begin_layout Standard
+For continuity,
+ work separately on each finite block.
+ Couple two versions by using the same first bits and common uniform draws at each transition.
+ Given the labels,
+ let 
+\begin_inset Formula $D$
+\end_inset
+
+ be the mask of sites at which their bits differ.
+ Given also 
+\begin_inset Formula $D$
+\end_inset
+
+,
+ their block density matrices are unitarily conjugate.
+ At the marked positions interchange the two pure states by a unitary,
+ choosing phases so their inner product is real.
+ For the singlets the swap of wires 2 and 4 does this directly.
+\end_layout
+
+\begin_layout Standard
+The entropy of a mixture lies between its average component entropy and that average plus the mixing entropy.
+ Applied to the two decompositions by 
+\begin_inset Formula $D$
+\end_inset
+
+,
+ this bounds the absolute difference in block entropy by the conditional entropy of the mask.
+ The mask is determined by the transition disagreements.
+ At gap 12 their probability is 
+\begin_inset Formula $|a-a'|$
+\end_inset
+
+ and above 12 it is 
+\begin_inset Formula $|b-b'|$
+\end_inset
+
+.
+ Let 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ denote the probability that a site is exposed and its previous exposure at the same vertex occurred exactly 12 steps earlier.
+ A cluster start in the block is either a first exposure there or a transition with gap at least 12.
+ The expected number of first exposures is 
+\begin_inset Formula $O(\sqrt{n})$
+\end_inset
+
+.
+ Thus the expected numbers of gap-12 and larger-gap transitions divided by 
+\begin_inset Formula $n$
+\end_inset
+
+ tend to 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ and 
+\begin_inset Formula $C-\lambda$
+\end_inset
+
+,
+ respectively.
+ Dividing the mask entropy bound by 
+\begin_inset Formula $n$
+\end_inset
+
+ gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+|F(a,b)-F(a',b')|\le\lambda h_{2}(|a-a'|)+(C-\lambda)h_{2}(|b-b'|).
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Continuity on the diagonal from 
+\begin_inset Formula $(0,0)$
+\end_inset
+
+ to 
+\begin_inset Formula $(1/2,1/2)$
+\end_inset
+
+ completes the interval proof.
+ No linear scaling law for the intermediate rates is assumed.
+\end_layout
+
+\begin_layout Section
+A measured word
+\end_layout
+
+\begin_layout Standard
+Use the singlet pairing code,
+ so 
+\begin_inset Formula $r=1/2$
+\end_inset
+
+.
+ Read all labels and measure all leg qubits in the computational basis.
+ For an exposed site report A or B only when the observed string uniquely identifies it in the table above.
+ A conclusive answer has probability 
+\begin_inset Formula $1/2$
+\end_inset
+
+ for either state.
+\end_layout
+
+\begin_layout Standard
+Consider the event with thirteen labels 
+\begin_inset Formula $0^{6}1^{6}0$
+\end_inset
+
+ and conclusive reports 
+\begin_inset Formula $A^{12}B$
+\end_inset
+
+.
+ The walk goes six levels out,
+ then retraces its path.
+ The integer coordinate distinguishes the seven levels.
+ Seven first bits must be zero.
+ The five interior repeats have gaps 
+\begin_inset Formula $2,4,6,8,10$
+\end_inset
+
+ and the final gap is 12.
+ Only the final return needs a flip.
+ Thus the measured event has probability
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+m=4^{-13}2^{-7}a\,2^{-13}=2^{-46}a.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The probability is extremely small.
+ For an experiment one can condition on the thirteen labels in the preparation and read only the endpoints.
+ Given both endpoint reports are conclusive,
+ the probability of a change is 
+\begin_inset Formula $a$
+\end_inset
+
+.
+ The latter is a different,
+ much easier measurement.
+\end_layout
+
+\begin_layout Subsection
+A rectangle of attainable pairs
+\end_layout
+
+\begin_layout Standard
+A gap-12 transition requires exposure at both ends and return to the same integer level after twelve steps.
+ Each direction has independent sign and exposure under the uniform four-label law.
+ Therefore
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+\lambda\le\frac{1}{4}\binom{12}{6}2^{-12}=\frac{231}{4096}<\frac{1}{16}.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+For 
+\series bold
+every
+\series default
+ 
+\begin_inset Formula $a\in[0,1/2]$
+\end_inset
+
+,
+ compare 
+\begin_inset Formula $F(a,0)$
+\end_inset
+
+ with 
+\begin_inset Formula $F(0,0)$
+\end_inset
+
+ and 
+\begin_inset Formula $F(a,1/2)$
+\end_inset
+
+ with 
+\begin_inset Formula $F(1/2,1/2)$
+\end_inset
+
+.
+ In each comparison only the gap-12 parameter changes.
+ Since 
+\begin_inset Formula $h_{2}\le1$
+\end_inset
+
+,
+ the continuity estimate gives
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+F(a,0)\le\lambda,\qquad F(a,1/2)\ge M(1/2)-\lambda>1/4.
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The last strict inequality needs no rounded calculation.
+ Since 
+\begin_inset Formula $g(k)\ge h_{2}(1/4)>4/5$
+\end_inset
+
+ by 
+\begin_inset Formula $3^{5}<2^{8}$
+\end_inset
+
+,
+ use 
+\begin_inset Formula $M(1/2)>4C/5$
+\end_inset
+
+.
+ For fixed 
+\begin_inset Formula $a$
+\end_inset
+
+,
+ varying 
+\begin_inset Formula $b$
+\end_inset
+
+ continuously now gives every loss between 
+\begin_inset Formula $1/16$
+\end_inset
+
+ and 
+\begin_inset Formula $1/4$
+\end_inset
+
+.
+ Hence the pair of measured probability and quantum entropy loss ranges over a set containing the entire rectangle
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+[0,2^{-47}]\times[1/16,1/4].
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+In particular the same thirteen-site event probability can accompany different entropy rates in this two-parameter family.
+ The one-parameter inversion from the classical example does not follow for this enlarged family.
+\end_layout
+
+\begin_layout Subsection
+Algebraic independence in a Cohen extension
+\end_layout
+
+\begin_layout Standard
+For every countable field 
+\begin_inset Formula $K$
+\end_inset
+
+ of real numbers there is a nonempty perfect set of attainable pairs in this rectangle whose coordinates are jointly algebraically independent over 
+\begin_inset Formula $K$
+\end_inset
+
+.
+ In an extension by one Cohen real over 
+\begin_inset Formula $V$
+\end_inset
+
+,
+ the same conclusion holds with 
+\begin_inset Formula $K=\mathbb{R}^{V}$
+\end_inset
+
+.
+ In detail,
+ for every 
+\begin_inset Formula $k\ge1$
+\end_inset
+
+ and every ordered tuple of 
+\begin_inset Formula $k$
+\end_inset
+
+ distinct selected pairs 
+\begin_inset Formula $(m_{i},f_{i})$
+\end_inset
+
+,
+ every nonzero polynomial over 
+\begin_inset Formula $K$
+\end_inset
+
+ in the 
+\begin_inset Formula $2k$
+\end_inset
+
+ coordinates has nonzero value at 
+\begin_inset Formula $(m_{1},f_{1},\ldots,m_{k},f_{k})$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Here is the argument.
+ Start with a closed rational subrectangle of positive area inside the displayed rectangle.
+ Use this fixed box as root.
+ A condition is a finite full binary tree of nondegenerate closed rational boxes with all leaves at a common depth.
+ Every box at depth 
+\begin_inset Formula $n$
+\end_inset
+
+ has diameter at most 
+\begin_inset Formula $2^{-n}$
+\end_inset
+
+.
+ Children have disjoint closures inside their parent.
+ For a given nonzero polynomial and separation level 
+\begin_inset Formula $l$
+\end_inset
+
+,
+ require nonvanishing on every ordered product of leaf boxes with pairwise distinct ancestors at level 
+\begin_inset Formula $l$
+\end_inset
+
+.
+ Extend to at least that level first.
+ Choose one point per current leaf.
+ The forbidden choices form a finite union of nowhere dense polynomial zero sets in the product of the leaf interiors because the selected leaves are distinct.
+ Shrink neighborhoods of the chosen points and put two children in each so the nonvanishing persists.
+ This is a dense requirement preserved by end extension.
+ Every tuple of distinct limit points separates at some finite level.
+\end_layout
+
+\begin_layout Standard
+For countable 
+\begin_inset Formula $K$
+\end_inset
+
+ schedule all such requirements.
+ For the ground-model claim,
+ the finite rational trees under end extension are Cohen forcing.
+ Each tree has countably infinitely many one-level extensions,
+ so the conditions code finite sequences of naturals.
+ Writing each entry as a string of ones terminated by a zero identifies these with a dense subset of binary strings.
+ A generic tree meets every ground-model requirement.
+ On a specified product of closed boxes nonvanishing has a positive rational lower bound in absolute value by compactness.
+ The bound holds on rational tuples unchanged in the extension,
+ hence on new tuples by continuity.
+ The perfect limit set therefore works for all polynomials over the old reals,
+ each having a finite coefficient list in the old model.
+\end_layout
+
+\begin_layout Standard
+The rectangle proof holds in the extension as well,
+ so every selected point has a mixing realization there.
+ This is an existence statement about pairs.
+ It does not assert a continuous choice of processes,
+ probabilistic independence,
+ or independence from ZFC.
+ The rectangle makes it unnecessary to assume analyticity of the entropy rate.
+ The interval itself needs no forcing.
+\end_layout
+
+\begin_layout Section
+Audit guide
+\end_layout
+
+\begin_layout Standard
+The main proof obligations are the geometric law at cluster starts,
+ the finite-block coupling by a mask of bit differences,
+ and the rectangle bound uniform in 
+\begin_inset Formula $a$
+\end_inset
+
+.
+ For the forcing statement,
+ check that the rational lower bound survives for tuples of new branches.
+\end_layout
+
+\begin_layout Standard
+Run the following from the repository root with Python 3.10 or newer and assertions enabled.
+ No external packages or quantum processor are needed.
+\end_layout
+
+\begin_layout LyX-Code
+python3 verify_extensions.py
+\end_layout
+
+\begin_layout LyX-Code
+python3 verify_spectrum.py
+\end_layout
+
+\begin_layout LyX-Code
+python3 verify_quantum.py
+\end_layout
+
+\begin_layout Standard
+The 
+\begin_inset CommandInset href
+LatexCommand href
+name "alphabet checks"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_extensions.py"
+literal "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset href
+LatexCommand href
+name "classical interval checks"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_spectrum.py"
+literal "false"
+
+\end_inset
+
+ verify the finite data used from the classical construction.
+ The 
+\begin_inset CommandInset href
+LatexCommand href
+name "quantum verifier"
+target "https://github.com/rbajaj5/odd-moments/blob/main/verify_quantum.py"
+literal "false"
+
+\end_inset
+
+ constructs both four-qubit states,
+ checks basis discrimination and the Pauli observable,
+ and compares an exposed-return recurrence with enumeration of all 4,194,304 eleven-step histories.
+ It checks the numerical bounds in the rectangle proof and enumerates the seven initial bits and the final flip on the thirteen-site test path.
+ For an exact endpoint enclosure at 
+\begin_inset Formula $r=1/2$
+\end_inset
+
+ it uses
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\[
+1-h_{2}((1+x)/2)=\frac{1}{\ln2}\sum_{j\ge1}\frac{x^{2j}}{2j(2j-1)},\qquad\mathbb{E}r^{2jK_{*}}=\frac{p\,r^{2j}}{1-(1-p)r^{2j}},
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+where 
+\begin_inset Formula $K_{*}$
+\end_inset
+
+ is the geometric cluster size.
+ After 
+\begin_inset Formula $N$
+\end_inset
+
+ terms the numerator series has remainder at most 
+\begin_inset Formula $r^{2N+2}/(1-r^{2})$
+\end_inset
+
+.
+ The identity 
+\begin_inset Formula $\ln2=2\sum_{j\ge0}3^{-2j-1}/(2j+1)$
+\end_inset
+
+ gives a second rational enclosure by a geometric tail.
+ The reported decimals are rounded outwards.
+ The finite calculations support the proofs.
+ They do not verify the limiting or set-theoretic arguments.
+\end_layout
+
+\begin_layout Standard
+The result is specific to this encoding and source class.
+ It establishes no advantage over classical computation and makes no empirical claim about natural text.
+ A useful follow-up would compare models on held-out regroupings of exactly the same signs,
+ with a bag-of-signs baseline and a dephased control.
+\end_layout
+
+\begin_layout Section
+Sources
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Yun and Zhang, Shtukas and the Taylor expansion of L-functions, §5"
+target "https://math.mit.edu/~zyun/Taylor_Expansion_published.pdf"
+literal "false"
+
+\end_inset
+
+ for elementary modifications and Frobenius compatibility.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Piedeleu, Kartsaklis, Coecke and Sadrzadeh, Open System Categorical Quantum Semantics in Natural Language Processing"
+target "https://arxiv.org/abs/1502.00831"
+literal "false"
+
+\end_inset
+
+ for density matrices in compositional semantics.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Lorenz et al., QNLP in Practice"
+target "https://arxiv.org/abs/2102.12846"
+literal "false"
+
+\end_inset
+
+ for syntax-sensitive circuit models and baselines.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Watrous, The Theory of Quantum Information, chapter 5"
+target "https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf"
+literal "false"
+
+\end_inset
+
+ for quantum entropy,
+ subadditivity and mixture bounds.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset CommandInset href
+LatexCommand href
+name "Mycielski, Independent sets in topological algebras"
+target "https://doi.org/10.4064/fm-55-2-139-147"
+literal "false"
+
+\end_inset
+
+,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Cohen, The Independence of the Continuum Hypothesis"
+target "https://doi.org/10.1073/pnas.50.6.1143"
+literal "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset href
+LatexCommand href
+name "Fatalini and Schindler, introduction"
+target "https://arxiv.org/abs/2412.00616"
+literal "false"
+
+\end_inset
+
+ for the perfect-set and forcing background.
+\end_layout
+
+\begin_layout Standard
+The pairing model and the deductions about its entropy and measured event are proposed applications in this note.
+ No priority claim is made.
+\end_layout
+
+\end_body
+\end_document
